@@ -28,6 +28,8 @@ $related_reading = array(
 	'service:stove-oven-repair'        => array( array( 'oven-not-heating', 'Oven not heating? Gas and electric causes' ) ),
 	'service:freezer-repair'           => array( array( 'freezer-not-freezing', 'Freezer not freezing? What to check' ) ),
 	'service:garbage-disposal-repair'  => array( array( 'garbage-disposal-humming', 'Garbage disposal humming but not working?' ) ),
+	'service:cooktop-repair'           => array( array( 'oven-not-heating', 'Oven not heating? Gas and electric causes' ), array( 'what-are-the-different-types-of-stoves', 'What are the different types of stoves?' ) ),
+	'service:dryer-vent-cleaning'      => array( array( 'dryer-not-heating', 'Dryer not heating? Causes and fixes' ) ),
 	'service:refrigerator-repair'      => array( array( 'refrigerator-not-cooling-what-might-be-wrong', 'Refrigerator not cooling: what might be wrong' ), array( 'freezer-not-freezing', 'Freezer not freezing? What to check' ) ),
 	'service:washer-repair'            => array( array( 'what-to-do-if-your-washing-machine-is-not-draining', 'Washing machine not draining? What to do' ) ),
 	'brand:samsung'                    => array( array( 'samsung-ice-maker-freezing-up', 'Samsung ice maker freezing up? Why it keeps happening' ) ),
@@ -107,7 +109,11 @@ function top_seed_attachment( string $key ): int {
 $service_featured = array(
 	'refrigerator-repair' => 'photo-refrigerator-evaporator-coil-houston-tx-16x9',
 	'stove-oven-repair'   => 'photo-gas-range-stove-houston-tx-16x9',
-	'cooktop-repair'      => 'photo-gas-cooktop-repair-houston-tx',
+	'cooktop-repair'      => 'photo-gas-cooktop-repair-houston-tx-16x9',
+	'ice-maker-repair'    => 'photo-ice-maker-water-pump-houston-tx-16x9',
+	'freezer-repair'      => 'photo-freezer-evaporator-coil-houston-tx-16x9',
+	// No dryer vent photo yet (asked the client for one): the technician shot is the honest stand-in for social cards only.
+	'dryer-vent-cleaning' => 'photo-appliance-repair-technician-houston-tx-16x9',
 );
 
 /* JPG social image per post/service (og:image must be PNG/JPG — social networks reject AVIF). */
@@ -115,6 +121,9 @@ $social_jpg = array(
 	'refrigerator-repair'                          => 'og-refrigerator-repair-houston-tx',
 	'stove-oven-repair'                            => 'og-stove-oven-repair-houston-tx',
 	'cooktop-repair'                               => 'og-cooktop-repair-houston-tx',
+	'ice-maker-repair'                             => 'og-ice-maker-repair-houston-tx',
+	'freezer-repair'                               => 'og-freezer-repair-houston-tx',
+	'dryer-vent-cleaning'                          => 'og-appliance-repair-technician-houston-tx',
 	'refrigerator-not-cooling-what-might-be-wrong' => 'og-refrigerator-repair-houston-tx',
 	'what-happens-when-a-refrigerator'             => 'og-refrigerator-compressor-houston-tx',
 	'what-are-the-different-types-of-stoves'       => 'og-stove-oven-repair-houston-tx',
@@ -329,6 +338,8 @@ $social_for_photo = array(
 	'photo-oven-heating-element-houston-tx-16x9'        => 'og-oven-heating-element-houston-tx',
 	'photo-refrigerator-evaporator-coil-houston-tx-16x9' => 'og-refrigerator-repair-houston-tx',
 	'photo-refrigerator-compressor-houston-tx-16x9'     => 'og-refrigerator-compressor-houston-tx',
+	'photo-ice-maker-evaporator-houston-tx-16x9'       => 'og-ice-maker-evaporator-houston-tx',
+	'photo-freezer-evaporator-coil-houston-tx-16x9'    => 'og-freezer-repair-houston-tx',
 );
 foreach ( $new_posts as $slug => $np ) {
 	$body = '/project/seed/posts/' . $slug . '.html';

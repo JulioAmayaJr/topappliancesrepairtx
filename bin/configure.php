@@ -66,6 +66,14 @@ $photo_files = array(
 	'oven-heating-element-houston-tx-16x9'          => array( 'Oven heating element (wide)', 'Electric oven bake element glowing during a heating test in Houston, TX' ),
 	'refrigerator-compressor-houston-tx-16x9'       => array( 'Refrigerator compressor (wide)', 'New compressor ready to be installed in a refrigerator in Houston, TX' ),
 	'gas-range-stove-houston-tx-16x9'               => array( 'Gas range burners (wide)', 'Gas range burners being tested during a stove repair in Houston, TX' ),
+	'gas-cooktop-repair-houston-tx-16x9'            => array( 'Gas cooktop burners (wide)', 'Gas cooktop with all four burners lit during a cooktop repair in Houston, TX' ),
+	// Client photos 10-13 (2026-11), shot at full resolution: ice maker and freezer work.
+	'ice-maker-repair-houston-tx'                   => array( 'Ice maker repair in Houston, TX', 'Undercounter ice machine with the door open and an empty bin during an ice maker repair in Houston, TX' ),
+	'ice-maker-water-pump-houston-tx'               => array( 'Ice maker water pump and condenser in Houston, TX', 'Water pump, compressor and condenser inside an undercounter ice machine during an ice maker repair in Houston, TX' ),
+	'ice-maker-water-pump-houston-tx-16x9'          => array( 'Ice maker water pump (wide)', 'Water pump, compressor and condenser inside an undercounter ice machine during an ice maker repair in Houston, TX' ),
+	'ice-maker-evaporator-houston-tx-16x9'          => array( 'Ice maker evaporator (wide)', 'Evaporator and water system of an undercounter ice machine opened for an ice maker repair in Houston, TX' ),
+	'freezer-evaporator-coil-houston-tx'            => array( 'Freezer evaporator coil in Houston, TX', 'Evaporator coil, fan and defrost parts behind the rear panel of a freezer during a freezer repair in Houston, TX' ),
+	'freezer-evaporator-coil-houston-tx-16x9'       => array( 'Freezer evaporator coil (wide)', 'Evaporator coil, fan and defrost parts behind the rear panel of a freezer during a freezer repair in Houston, TX' ),
 );
 $photo_ids = array();
 foreach ( $photo_files as $file => $meta ) {
@@ -86,6 +94,9 @@ update_option(
 			'photo-stove'                   => $photo_ids['gas-range-stove-repair-houston-tx'],
 			'photo-microwave'               => $photo_ids['built-in-microwave-oven-repair-houston-tx'],
 			'photo-cooktop'                 => $photo_ids['gas-cooktop-repair-houston-tx'],
+			'photo-ice-maker'               => $photo_ids['ice-maker-repair-houston-tx'],
+			'photo-ice-maker-pump'          => $photo_ids['ice-maker-water-pump-houston-tx'],
+			'photo-freezer-evaporator'      => $photo_ids['freezer-evaporator-coil-houston-tx'],
 		)
 	)
 );
@@ -103,6 +114,9 @@ foreach ( array(
 	'og-cooktop-repair-houston-tx'          => 'Gas cooktop with all four burners lit during a service visit in Houston, TX',
 	'og-appliance-repair-technician-houston-tx' => 'Top Appliances Repair technician working on a refrigerator compressor in Houston, TX',
 	'og-oven-heating-element-houston-tx'    => 'Electric oven bake element glowing during a heating test in Houston, TX',
+	'og-ice-maker-repair-houston-tx'        => 'Water pump, compressor and condenser inside an undercounter ice machine during an ice maker repair in Houston, TX',
+	'og-ice-maker-evaporator-houston-tx'    => 'Evaporator and water system of an undercounter ice machine opened for an ice maker repair in Houston, TX',
+	'og-freezer-repair-houston-tx'          => 'Evaporator coil, fan and defrost parts behind the rear panel of a freezer during a freezer repair in Houston, TX',
 ) as $og_file => $og_alt ) {
 	top_seed_media( $photo_dir . 'jpg/' . $og_file . '.jpg', $og_file, 'Social image: ' . $og_file, $og_alt );
 }

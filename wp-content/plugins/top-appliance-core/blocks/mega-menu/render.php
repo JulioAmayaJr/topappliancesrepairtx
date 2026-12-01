@@ -19,7 +19,7 @@ $sections = array(
 		'all'   => array( get_post_type_archive_link( 'service' ), 'All repair services' ),
 		'items' => array_map( fn( $s ) => array( $s['url'], $s['short'] . ' repair', $s['icon'] ), $services ),
 		'logos' => false,
-		'aside' => array( 'Same-day appointments', sprintf( 'Free estimate and a %s on parts and labor.', top_warranty_label() ) ),
+		'aside' => array( 'Same-day appointments', sprintf( 'Upfront pricing and a %s on parts and labor.', top_warranty_label() ) ),
 	),
 	'brands'    => array(
 		'label' => 'Brands',

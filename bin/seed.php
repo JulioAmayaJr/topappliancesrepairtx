@@ -186,7 +186,7 @@ foreach ( $content['services'] as $i => $s ) {
 		}
 		continue;
 	}
-	$provisional = $p( sprintf( 'Need %s in Houston? Top Appliances Repair sends a technician the same day, gives you a free estimate before any work starts and covers the repair with a warranty on parts and labor. We service every major brand, including Sub-Zero.', strtolower( $s['title'] ) ) );
+	$provisional = $p( sprintf( 'Need %s in Houston? Top Appliances Repair sends a technician the same day, gives you an upfront price before any work starts and covers the repair with a warranty on parts and labor. We service every major brand, including Sub-Zero.', strtolower( $s['title'] ) ) );
 	// Real photo (when we have one for this appliance) between the intro and the editor note.
 	if ( ! empty( $s['photo_slot'] ) ) {
 		$provisional .= "\n\n" . '<!-- wp:top/photo {"slot":"' . $s['photo_slot'] . '","sizes":"(min-width: 600px) 520px, calc(100vw - 2rem)"} /-->';
@@ -201,7 +201,7 @@ foreach ( $content['services'] as $i => $s ) {
 			'post_name'    => $s['slug'],
 			'post_title'   => $s['title'],
 			'menu_order'   => $i,
-			'post_excerpt' => sprintf( 'Same-day %s service in Houston, TX: free estimate and a warranty on parts and labor.', strtolower( $s['title'] ) ),
+			'post_excerpt' => sprintf( 'Same-day %s service in Houston, TX: upfront pricing and a warranty on parts and labor.', strtolower( $s['title'] ) ),
 			'post_content' => $provisional . "\n\n" . $todo . top_related_block( $related_reading, 'service:' . $s['slug'] ),
 		),
 		$meta + $provisional_meta
@@ -239,7 +239,7 @@ foreach ( $content['brands'] as $i => $b ) {
 		$content_html                  = top_build_brand_content( $d, $service_names ) . top_related_block( $related_reading, 'brand:' . $slug );
 		$excerpt                       = $d['meta_description'];
 	} else {
-		$content_html = $p( sprintf( 'Top Appliances Repair repairs %s appliances across Houston with same-day service, a free estimate and a warranty on parts and labor.', $b['title'] ) ) . "\n\n" . $todo;
+		$content_html = $p( sprintf( 'Top Appliances Repair repairs %s appliances across Houston with same-day service, upfront pricing and a warranty on parts and labor.', $b['title'] ) ) . "\n\n" . $todo;
 		$excerpt      = sprintf( '%s appliance repair in Houston, TX with same-day service.', $b['title'] );
 	}
 	top_upsert(
@@ -267,7 +267,7 @@ foreach ( $content['areas'] as $i => $a ) {
 		$content_html                    = top_build_area_content( $d, $service_names, $brand_names, $area_titles, $a );
 		$excerpt                         = $d['meta_description'];
 	} else {
-		$content_html = $p( sprintf( 'Top Appliances Repair serves homes in %s, TX with same-day appliance repair, a free estimate and a warranty on parts and labor.', $a['title'] ) ) . "\n\n" . $todo;
+		$content_html = $p( sprintf( 'Top Appliances Repair serves homes in %s, TX with same-day appliance repair, upfront pricing and a warranty on parts and labor.', $a['title'] ) ) . "\n\n" . $todo;
 		$excerpt      = sprintf( 'Same-day appliance repair in %s, TX.', $a['title'] );
 	}
 	top_upsert(
@@ -383,7 +383,7 @@ $home = top_upsert(
 	array( 'post_type' => 'page', 'post_name' => 'home', 'post_title' => 'Home', 'post_content' => $home_content ),
 	array(
 		'rank_math_title'          => 'Same-Day Appliance Repair Houston | Top Appliances Repair',
-		'rank_math_description'    => 'Same-day appliance repair in Houston, TX. Free estimate, 90-day warranty on parts and labor, all major brands including Sub-Zero. Call or book online.',
+		'rank_math_description'    => 'Same-day appliance repair in Houston, TX. Upfront pricing, 90-day warranty on parts and labor, all major brands including Sub-Zero. Call or book online.',
 		'rank_math_focus_keyword'  => 'appliance repair houston',
 		'rank_math_facebook_title' => 'Same-Day Appliance Repair in Houston, TX',
 		'rank_math_facebook_image' => wp_get_attachment_url( (int) ( get_option( 'top_media', array() )['og'] ?? 0 ) ),
@@ -411,9 +411,13 @@ $contact = top_upsert(
 		'post_type'    => 'page',
 		'post_name'    => 'contact',
 		'post_title'   => 'Contact Us',
-		'post_content' => $p( 'Call us, or send the form below and we will contact you to confirm a same-day visit.' ) . "\n\n" . '<!-- wp:pattern {"slug":"top-appliance/cta-form"} /-->',
+		'post_content' => $p( 'Call us, or send the form below and we will contact you to confirm a same-day visit.' ) . "\n\n" . '<!-- wp:pattern {"slug":"top-appliance/cta-form"} /-->'
+			. "\n\n" . '<!-- wp:top/faqs {"heading":"Booking, pricing and payment","lede":"What people ask us most before booking a visit."} /-->',
 	),
-	array( 'rank_math_description' => 'Contact Top Appliances Repair in Houston, TX: call 832-514-1594 or book same-day appliance repair online. Free estimate before any work starts.' )
+	array(
+		'top_faqs'              => $page_data['contact']['faqs'],
+		'rank_math_description' => 'Contact Top Appliances Repair in Houston, TX: call 832-514-1594 or book same-day appliance repair online. Upfront pricing before any work starts.',
+	)
 );
 $blog = top_upsert(
 	array( 'post_type' => 'page', 'post_name' => 'blog', 'post_title' => 'Appliance Repair Tips', 'post_content' => '' ),

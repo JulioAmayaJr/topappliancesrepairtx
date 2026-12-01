@@ -24,7 +24,7 @@
 
 <!-- wp:list {"className":"ta-checklist ta-checklist--dark"} -->
 <ul class="wp-block-list ta-checklist ta-checklist--dark"><!-- wp:list-item -->
-<li>Free estimate before any work</li>
+<li>Upfront price before any work</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->

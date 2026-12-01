@@ -16,7 +16,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph {"className":"ta-hero__lede"} -->
-<p class="ta-hero__lede">Fridge not cooling? Washer won’t drain? We send a technician the same day, with a free estimate before any work starts and a warranty on parts and labor.</p>
+<p class="ta-hero__lede">Fridge not cooling? Washer won’t drain? We send a technician the same day, with an upfront price before any work starts and a warranty on parts and labor.</p>
 <!-- /wp:paragraph -->
 
 <!-- wp:buttons {"className":"ta-hero__ctas"} -->

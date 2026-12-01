@@ -13,7 +13,7 @@ que el cliente pueda ir contestando por partes.
 | Qué muestran las fotos 4 y 6 | Son buenas fotos técnicas sin usar; falta confirmar marca para colocarlas |
 | Años en el negocio | El sitio viejo decía "más de 20 años", Business Info dice 10. La página About evita el número hasta que se confirme |
 | Razón social, equipo, licencias, seguro | Los piden BBB y Angi en el alta de directorios |
-| Estimado gratis y 90 días de garantía | Aparecen en todo el sitio y en las descripciones para directorios |
+| Garantía de 90 días | Aparece en todo el sitio y en las descripciones para directorios; sigue sin confirmar |
 | Pagos, cargo de visita, cancelación, repuestos por encargo | Son los 3 TODO que quedan dentro de los Términos y Condiciones |
 | Google Business Profile (CID 7779343947408438677) | Sin acceso no se puede optimizar el perfil ni traer reseñas reales |
 | Áreas de servicio faltantes | Hay 15 ciudades publicadas; el cliente mencionó que faltan 2 y no sabemos cuáles |
@@ -69,8 +69,8 @@ alta el negocio en los directorios (Google, BBB, Yelp, Angi, Cámara de Comercio
 3. ¿Cuántos técnicos son?
 4. ¿Tienen licencias o seguro que quieran que publiquemos? Angi los pide para
    dar de alta el perfil.
-5. ¿Es correcto que el estimado es gratis y que la garantía es de 90 días en
-   partes y mano de obra? Eso está escrito en todo el sitio, queremos confirmarlo.
+5. ¿Es correcto que la garantía es de 90 días en partes y mano de obra? Eso está
+   escrito en todo el sitio y es el único dato que nos falta confirmar.
 6. Google Business Profile: necesitamos que nos den acceso o que confirmen que
    ustedes lo controlan. Es el perfil que sale en el mapa de Google cuando se
    busca el negocio. Sin eso no podemos trabajar las reseñas ni el mapa.
@@ -83,15 +83,18 @@ alta el negocio en los directorios (Google, BBB, Yelp, Angi, Cámara de Comercio
 ## Mensaje 3 — Términos y condiciones
 
 ```
-Último bloque. Escribimos los Términos y Condiciones completos del sitio, pero
-hay 3 puntos que son decisión de ustedes y los dejamos marcados:
+Ya metimos en los Términos lo que nos pasaste: pago con tarjeta y Zelle, cargo de
+visita de $65 si no se hace la reparación, cancelación sin cargo avisando 6 horas
+antes, y depósito de $150 a $200 no reembolsable para repuestos por pedido especial.
 
-1. Pagos: ¿qué formas aceptan (efectivo, tarjeta, cheque, transferencia)?
-   ¿El impuesto va desglosado aparte?
-2. Visita: si el cliente decide no hacer la reparación después del diagnóstico,
-   ¿se le cobra algo? ¿Y hay política de cancelación o de cita perdida?
-3. Repuestos por pedido especial: ¿piden anticipo? Si el cliente cancela,
-   ¿se le devuelve? ¿Alguna vez instalan partes usadas o reacondicionadas?
+Nos quedaron 4 dudas chicas para cerrarlos:
+
+1. Los $65 de la visita: si el cliente SÍ acepta la reparación, ¿se le descuentan
+   del total o no se cobran?
+2. Si cancela con menos de 6 horas, o no hay nadie en la casa a la hora de la cita,
+   ¿se cobra algo? ¿Cuánto?
+3. ¿El impuesto va desglosado aparte en la factura?
+4. ¿Alguna vez instalan partes usadas o reacondicionadas?
 
 Recomendación: antes de publicarlos en firme, que los revise un abogado en Texas.
 Nosotros los dejamos listos y ustedes deciden cuándo activarlos.

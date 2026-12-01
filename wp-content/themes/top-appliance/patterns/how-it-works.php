@@ -48,7 +48,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>A technician comes to your home, finds the cause and gives you a free estimate before any work starts.</p>
+<p>A technician comes to your home, finds the cause and gives you the price before any work starts. A $65 service call fee applies only if you decide not to go ahead with the repair.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 

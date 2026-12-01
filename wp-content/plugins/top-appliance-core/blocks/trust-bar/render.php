@@ -12,7 +12,7 @@ if ( $days ) {
 if ( $years ) {
 	$items[] = array( 'medal', sprintf( '<span class="ta-count" data-count="%1$d">%1$d</span>+ years', $years ), 'Repairing Houston appliances' );
 }
-$items[] = array( 'clipboard', 'Free estimate', 'Know the cost before work starts' );
+$items[] = array( 'clipboard', 'Upfront pricing', 'Know the cost before work starts' );
 ?>
 <ul <?php echo top_block_wrapper( 'ta-trust' ); ?>>
 	<?php foreach ( $items as $i ) : ?>

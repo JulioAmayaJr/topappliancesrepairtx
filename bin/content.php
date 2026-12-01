@@ -90,7 +90,7 @@ function top_build_brand_content( array $d, array $services ): string {
 	$article .= top_b_heading( 'Where we repair ' . $title . ' appliances' ) . "\n\n";
 	$article .= top_b_paragraph(
 		sprintf(
-			'We cover %s and the surrounding cities, including %s. Same-day service, a free estimate before any work and a 90-day warranty on parts and labor apply everywhere we go.',
+			'We cover %s and the surrounding cities, including %s. Same-day service, an upfront price before any work and a 90-day warranty on parts and labor apply everywhere we go.',
 			'<a href="/service-areas/houston/">Houston</a>',
 			'<a href="/service-areas/katy/">Katy</a>, <a href="/service-areas/sugar-land/">Sugar Land</a>, <a href="/service-areas/cypress/">Cypress</a>, <a href="/service-areas/the-woodlands/">The Woodlands</a> and <a href="/service-areas/">11 more</a>'
 		)

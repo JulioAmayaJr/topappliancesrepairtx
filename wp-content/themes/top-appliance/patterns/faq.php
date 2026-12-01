@@ -30,9 +30,9 @@
 <!-- /wp:paragraph --></details>
 <!-- /wp:details -->
 
-<!-- wp:details {"summary":"How much does the estimate cost?"} -->
-<details class="wp-block-details"><summary>How much does the estimate cost?</summary><!-- wp:paragraph -->
-<p>Nothing. The technician diagnoses the problem and gives you a free estimate before any work starts. You decide whether to go ahead.</p>
+<!-- wp:details {"summary":"Do you charge for the diagnostic visit?"} -->
+<details class="wp-block-details"><summary>Do you charge for the diagnostic visit?</summary><!-- wp:paragraph -->
+<p>The technician diagnoses the problem at your home and gives you the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit.</p>
 <!-- /wp:paragraph --></details>
 <!-- /wp:details -->
 

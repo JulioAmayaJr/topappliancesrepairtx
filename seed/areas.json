@@ -1,7 +1,7 @@
 {
  "houston": {
   "title": "Houston",
-  "lede": "Top Appliances Repair is a Houston appliance repair company. We repair refrigerators, washers, dryers, dishwashers, stoves, ovens, cooktops, microwaves, freezers, ice makers and garbage disposals for every major brand, including Sub-Zero. Our shop is in southwest Houston, we offer same-day visits across the city, and every job starts with a free estimate.",
+  "lede": "Top Appliances Repair is a Houston appliance repair company. We repair refrigerators, washers, dryers, dishwashers, stoves, ovens, cooktops, microwaves, freezers, ice makers and garbage disposals for every major brand, including Sub-Zero. Our shop is in southwest Houston, we offer same-day visits across the city, and every job starts with an upfront price.",
   "notes": [
    {
     "h": "Dispatched from southwest Houston",
@@ -23,7 +23,7 @@
    },
    {
     "q": "How much does a repair cost?",
-    "a": "The technician diagnoses the appliance at your home and gives you a free estimate before any work starts. You see the price first and decide whether to go ahead."
+    "a": "The technician diagnoses the appliance at your home and gives you the price before any work starts, so you see it first and decide whether to go ahead. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
    },
    {
     "q": "Which brands do you repair in Houston?",
@@ -34,7 +34,7 @@
     "a": "Yes. Every repair is covered by our 90-day warranty on the parts we install and the labor."
    }
   ],
-  "meta_description": "Appliance repair in Houston, TX: refrigerators, washers, dryers, dishwashers and ovens. Same-day service, free estimate and a 90-day warranty.",
+  "meta_description": "Appliance repair in Houston, TX: refrigerators, washers, dryers, dishwashers and ovens. Same-day service, upfront pricing and a 90-day warranty.",
   "nearby": [
    "bellaire",
    "memorial",
@@ -45,7 +45,7 @@
  },
  "katy": {
   "title": "Katy",
-  "lede": "Top Appliances Repair serves Katy, TX with same-day appliance repair: refrigerators, washers, dryers, dishwashers, ovens, cooktops, microwaves and ice makers, for every major brand including Sub-Zero. Technicians run west on I-10 from our Houston shop, and every visit starts with a free estimate.",
+  "lede": "Top Appliances Repair serves Katy, TX with same-day appliance repair: refrigerators, washers, dryers, dishwashers, ovens, cooktops, microwaves and ice makers, for every major brand including Sub-Zero. Technicians run west on I-10 from our Houston shop, and every visit starts with an upfront price.",
   "notes": [
    {
     "h": "Katy, Cinco Ranch and the I-10 corridor",
@@ -70,15 +70,15 @@
     "a": "Refrigerators, freezers, ice makers, washers, dryers, dishwashers, stoves, ovens, cooktops, microwaves and garbage disposals, plus dryer vent cleaning."
    },
    {
-    "q": "Is the estimate free in Katy?",
-    "a": "Yes. The technician diagnoses the appliance at your home and gives you a free estimate before any work begins."
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "The technician diagnoses the appliance at your home and gives you the price of the repair before any work begins. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
    },
    {
     "q": "Do you repair built-in and panel-ready appliances?",
     "a": "Yes. Built-in refrigeration, wall ovens and panel-ready dishwashers are repaired in place, with the cabinetry and panels left intact."
    }
   ],
-  "meta_description": "Appliance repair in Katy, TX and Cinco Ranch: refrigerators, washers, dryers, dishwashers and ovens. Same-day service and a free estimate first.",
+  "meta_description": "Appliance repair in Katy, TX and Cinco Ranch: refrigerators, washers, dryers, dishwashers and ovens. Same-day service and upfront pricing before any work.",
   "nearby": [
    "cinco-ranch",
    "fulshear",
@@ -89,7 +89,7 @@
  },
  "cypress": {
   "title": "Cypress",
-  "lede": "Top Appliances Repair serves Cypress, TX with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens, cooktops and ice makers, covering every major brand including Sub-Zero. Technicians run northwest along US-290, and every visit starts with a free estimate.",
+  "lede": "Top Appliances Repair serves Cypress, TX with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens, cooktops and ice makers, covering every major brand including Sub-Zero. Technicians run northwest along US-290, and every visit starts with an upfront price.",
   "notes": [
    {
     "h": "Northwest Harris County along US-290",
@@ -118,11 +118,11 @@
     "a": "Yes, every repair carries our 90-day warranty on parts and labor."
    },
    {
-    "q": "Do I pay for the diagnosis?",
-    "a": "No. You get a free estimate before any work starts, so you know the price before deciding."
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "You get the price of the repair before any work starts, so you know it before deciding. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
    }
   ],
-  "meta_description": "Appliance repair in Cypress, TX: refrigerators, garage freezers, washers, dryers and ovens. Same-day service, free estimate, 90-day warranty.",
+  "meta_description": "Appliance repair in Cypress, TX: refrigerators, garage freezers, washers, dryers and ovens. Same-day service, upfront pricing, 90-day warranty.",
   "nearby": [
    "jersey-village",
    "tomball",
@@ -133,7 +133,7 @@
  },
  "richmond": {
   "title": "Richmond",
-  "lede": "Top Appliances Repair serves Richmond, TX with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens and ice makers, for every major brand including Sub-Zero. We cover Fort Bend County along US-59, and every job starts with a free estimate.",
+  "lede": "Top Appliances Repair serves Richmond, TX with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens and ice makers, for every major brand including Sub-Zero. We cover Fort Bend County along US-59, and every job starts with an upfront price.",
   "notes": [
    {
     "h": "Fort Bend County along US-59",
@@ -155,7 +155,7 @@
    },
    {
     "q": "Do you repair older appliances?",
-    "a": "Yes. Older machines are often mechanically simple and the common failures — pumps, belts, elements, thermostats — are affordable repairs. The free estimate lets you compare before deciding."
+    "a": "Yes. Older machines are often mechanically simple and the common failures — pumps, belts, elements, thermostats — are affordable repairs. The upfront price lets you compare before deciding."
    },
    {
     "q": "What brands do you service in Richmond?",
@@ -166,7 +166,7 @@
     "a": "Yes, 90 days on the parts we install and the labor."
    }
   ],
-  "meta_description": "Appliance repair in Richmond, TX: refrigerators, washers, dryers, dishwashers and ovens in Fort Bend County. Same-day service, free estimate.",
+  "meta_description": "Appliance repair in Richmond, TX: refrigerators, washers, dryers, dishwashers and ovens in Fort Bend County. Same-day service, upfront pricing.",
   "nearby": [
    "sugar-land",
    "fulshear",
@@ -177,7 +177,7 @@
  },
  "fulshear": {
   "title": "Fulshear",
-  "lede": "Top Appliances Repair serves Fulshear, TX with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens, cooktops and ice makers, covering every major brand including Sub-Zero. Every visit starts with a free estimate before any work begins.",
+  "lede": "Top Appliances Repair serves Fulshear, TX with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens, cooktops and ice makers, covering every major brand including Sub-Zero. Every visit starts with an upfront price before any work begins.",
   "notes": [
    {
     "h": "Western Fort Bend County",
@@ -202,15 +202,15 @@
     "a": "Refrigerators, freezers, ice makers, washers, dryers, dishwashers, stoves, ovens, cooktops, microwaves and garbage disposals, plus dryer vent cleaning."
    },
    {
-    "q": "Is the estimate free?",
-    "a": "Yes, always, and you see the price before any work starts."
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "You see the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
    },
    {
     "q": "What areas near Fulshear do you serve?",
     "a": "Katy, Cinco Ranch, Richmond and Sugar Land, along with Houston itself."
    }
   ],
-  "meta_description": "Appliance repair in Fulshear, TX: built-in refrigerators, pro ranges, washers and dryers. Same-day service and a free estimate before any work.",
+  "meta_description": "Appliance repair in Fulshear, TX: built-in refrigerators, pro ranges, washers and dryers. Same-day service and an upfront price before any work.",
   "nearby": [
    "katy",
    "cinco-ranch",
@@ -221,7 +221,7 @@
  },
  "jersey-village": {
   "title": "Jersey Village",
-  "lede": "Top Appliances Repair serves Jersey Village, TX with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens and ice makers, for every major brand including Sub-Zero. Every visit starts with a free estimate before any work begins.",
+  "lede": "Top Appliances Repair serves Jersey Village, TX with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens and ice makers, for every major brand including Sub-Zero. Every visit starts with an upfront price before any work begins.",
   "notes": [
    {
     "h": "An independent city inside northwest Harris County",
@@ -247,14 +247,14 @@
    },
    {
     "q": "How long does a typical repair take?",
-    "a": "Most repairs are diagnosed and completed in a single visit, once the technician confirms the cause and you approve the free estimate."
+    "a": "Most repairs are diagnosed and completed in a single visit, once the technician confirms the cause and you approve the upfront price."
    },
    {
     "q": "Is there a warranty?",
     "a": "Yes, 90 days on parts and labor."
    }
   ],
-  "meta_description": "Appliance repair in Jersey Village, TX: refrigerators, washers, dryers, dishwashers and ovens. Same-day service and a free estimate up front.",
+  "meta_description": "Appliance repair in Jersey Village, TX: refrigerators, washers, dryers, dishwashers and ovens. Same-day service and upfront pricing before any work.",
   "nearby": [
    "cypress",
    "tomball",
@@ -265,7 +265,7 @@
  },
  "cinco-ranch": {
   "title": "Cinco Ranch",
-  "lede": "Top Appliances Repair serves Cinco Ranch with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens, cooktops and ice makers, covering every major brand including Sub-Zero. Every job starts with a free estimate before any work begins.",
+  "lede": "Top Appliances Repair serves Cinco Ranch with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens, cooktops and ice makers, covering every major brand including Sub-Zero. Every job starts with an upfront price before any work begins.",
   "notes": [
    {
     "h": "A master-planned community in Katy",
@@ -294,11 +294,11 @@
     "a": "Katy, Fulshear, Richmond and Sugar Land, along with Houston."
    },
    {
-    "q": "Is the estimate free?",
-    "a": "Yes, and the repair is covered by our 90-day warranty on parts and labor."
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "You get the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit. The repair itself is covered by our 90-day warranty on parts and labor."
    }
   ],
-  "meta_description": "Appliance repair in Cinco Ranch, Katy TX: built-in ovens, refrigerators, washers and dryers. Same-day service and a free estimate before work.",
+  "meta_description": "Appliance repair in Cinco Ranch, Katy TX: built-in ovens, refrigerators, washers and dryers. Same-day service and an upfront price before work.",
   "nearby": [
    "katy",
    "fulshear",
@@ -309,7 +309,7 @@
  },
  "hockley": {
   "title": "Hockley",
-  "lede": "Top Appliances Repair serves Hockley, TX with same-day appliance repair for refrigerators, freezers, washers, dryers, dishwashers and ovens, covering every major brand including Sub-Zero. Every visit starts with a free estimate before any work begins.",
+  "lede": "Top Appliances Repair serves Hockley, TX with same-day appliance repair for refrigerators, freezers, washers, dryers, dishwashers and ovens, covering every major brand including Sub-Zero. Every visit starts with an upfront price before any work begins.",
   "notes": [
    {
     "h": "Northwest, past Cypress on US-290",
@@ -334,15 +334,15 @@
     "a": "Cypress, Tomball, Jersey Village and Spring, plus Houston itself."
    },
    {
-    "q": "Do I pay for the diagnosis?",
-    "a": "No. The estimate is free and comes before any work starts."
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "The technician diagnoses the appliance at your home and gives you the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
    },
    {
     "q": "Is the repair warrantied?",
     "a": "Yes, 90 days on parts and labor."
    }
   ],
-  "meta_description": "Appliance repair in Hockley, TX: garage refrigerators, chest freezers, washers, dryers and ovens. Same-day service and a free estimate first.",
+  "meta_description": "Appliance repair in Hockley, TX: garage refrigerators, chest freezers, washers, dryers and ovens. Same-day service and upfront pricing before any work.",
   "nearby": [
    "cypress",
    "tomball",
@@ -353,7 +353,7 @@
  },
  "sugar-land": {
   "title": "Sugar Land",
-  "lede": "Top Appliances Repair serves Sugar Land, TX with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens, cooktops and ice makers, for every major brand including Sub-Zero. Every job starts with a free estimate before any work begins.",
+  "lede": "Top Appliances Repair serves Sugar Land, TX with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens, cooktops and ice makers, for every major brand including Sub-Zero. Every job starts with an upfront price before any work begins.",
   "notes": [
    {
     "h": "Fort Bend County along US-59",
@@ -382,11 +382,11 @@
     "a": "Richmond, Fulshear, Katy, Cinco Ranch, Bellaire and Houston."
    },
    {
-    "q": "Is the estimate free?",
-    "a": "Yes, and every repair carries a 90-day warranty on parts and labor."
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "You get the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit. The repair itself carries our 90-day warranty on parts and labor."
    }
   ],
-  "meta_description": "Appliance repair in Sugar Land, TX: built-in refrigerators, dishwashers, washers, dryers and ovens. Same-day service and a free estimate first.",
+  "meta_description": "Appliance repair in Sugar Land, TX: built-in refrigerators, dishwashers, washers, dryers and ovens. Same-day service and upfront pricing before any work.",
   "nearby": [
    "richmond",
    "fulshear",
@@ -397,7 +397,7 @@
  },
  "the-woodlands": {
   "title": "The Woodlands",
-  "lede": "Top Appliances Repair serves The Woodlands, TX with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens, cooktops and ice makers, covering every major brand including Sub-Zero. Every visit starts with a free estimate before work begins.",
+  "lede": "Top Appliances Repair serves The Woodlands, TX with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens, cooktops and ice makers, covering every major brand including Sub-Zero. Every visit starts with an upfront price before work begins.",
   "notes": [
    {
     "h": "Montgomery County along I-45",
@@ -427,10 +427,10 @@
    },
    {
     "q": "Is the repair warrantied?",
-    "a": "Yes. Every repair carries our 90-day warranty on parts and labor, and the estimate is free."
+    "a": "Yes. Every repair carries our 90-day warranty on parts and labor, and you get the price before any work starts."
    }
   ],
-  "meta_description": "Appliance repair in The Woodlands, TX: built-in refrigerators, wall ovens, washers and dryers. Same-day service and a free estimate up front.",
+  "meta_description": "Appliance repair in The Woodlands, TX: built-in refrigerators, wall ovens, washers and dryers. Same-day service and upfront pricing before any work.",
   "nearby": [
    "spring",
    "tomball",
@@ -441,7 +441,7 @@
  },
  "spring": {
   "title": "Spring",
-  "lede": "Top Appliances Repair serves Spring, TX with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens and ice makers, for every major brand including Sub-Zero. Every job starts with a free estimate before any work begins.",
+  "lede": "Top Appliances Repair serves Spring, TX with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens and ice makers, for every major brand including Sub-Zero. Every job starts with an upfront price before any work begins.",
   "notes": [
    {
     "h": "North Harris County along I-45",
@@ -463,7 +463,7 @@
    },
    {
     "q": "Do you repair both older and newer appliances?",
-    "a": "Yes. Older machines are usually simple mechanical repairs, and newer ones report error codes that help narrow the diagnosis. Either way the estimate is free."
+    "a": "Yes. Older machines are usually simple mechanical repairs, and newer ones report error codes that help narrow the diagnosis. Either way you get the repair price before any work starts."
    },
    {
     "q": "What nearby areas do you serve?",
@@ -474,7 +474,7 @@
     "a": "Yes, 90 days on the parts we install and the labor."
    }
   ],
-  "meta_description": "Appliance repair in Spring, TX: refrigerators, washers, dryers, dishwashers and ovens. Same-day service, free estimate and a 90-day warranty.",
+  "meta_description": "Appliance repair in Spring, TX: refrigerators, washers, dryers, dishwashers and ovens. Same-day service, upfront pricing and a 90-day warranty.",
   "nearby": [
    "the-woodlands",
    "tomball",
@@ -485,7 +485,7 @@
  },
  "tomball": {
   "title": "Tomball",
-  "lede": "Top Appliances Repair serves Tomball, TX with same-day appliance repair for refrigerators, freezers, washers, dryers, dishwashers and ovens, covering every major brand including Sub-Zero. Every visit starts with a free estimate before any work begins.",
+  "lede": "Top Appliances Repair serves Tomball, TX with same-day appliance repair for refrigerators, freezers, washers, dryers, dishwashers and ovens, covering every major brand including Sub-Zero. Every visit starts with an upfront price before any work begins.",
   "notes": [
    {
     "h": "Northwest Harris County",
@@ -510,15 +510,15 @@
     "a": "Cypress, Hockley, Spring, The Woodlands, Jersey Village and Houston."
    },
    {
-    "q": "Is the estimate free?",
-    "a": "Yes. You get the price before any work starts."
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "You get the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
    },
    {
     "q": "Do you warranty the repair?",
     "a": "Yes, 90 days on parts and labor."
    }
   ],
-  "meta_description": "Appliance repair in Tomball, TX: washers, dryers, dryer vents, refrigerators and ovens. Same-day service and a free estimate before any work.",
+  "meta_description": "Appliance repair in Tomball, TX: washers, dryers, dryer vents, refrigerators and ovens. Same-day service and an upfront price before any work.",
   "nearby": [
    "cypress",
    "hockley",
@@ -529,7 +529,7 @@
  },
  "bellaire": {
   "title": "Bellaire",
-  "lede": "Top Appliances Repair serves Bellaire, TX with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens, cooktops and ice makers, for every major brand including Sub-Zero. Every job starts with a free estimate before any work begins.",
+  "lede": "Top Appliances Repair serves Bellaire, TX with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens, cooktops and ice makers, for every major brand including Sub-Zero. Every job starts with an upfront price before any work begins.",
   "notes": [
    {
     "h": "An independent city inside Houston",
@@ -558,11 +558,11 @@
     "a": "Houston, Memorial, The Heights and Sugar Land."
    },
    {
-    "q": "Is the estimate free?",
-    "a": "Yes, and the repair carries our 90-day warranty on parts and labor."
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "You get the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit. The repair itself carries our 90-day warranty on parts and labor."
    }
   ],
-  "meta_description": "Appliance repair in Bellaire, TX: built-in refrigerators, pro ranges, washers and dishwashers. Same-day service and a free estimate up front.",
+  "meta_description": "Appliance repair in Bellaire, TX: built-in refrigerators, pro ranges, washers and dishwashers. Same-day service and upfront pricing before any work.",
   "nearby": [
    "houston",
    "memorial",
@@ -573,7 +573,7 @@
  },
  "memorial": {
   "title": "Memorial",
-  "lede": "Top Appliances Repair serves the Memorial area of Houston with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens, cooktops and ice makers, covering every major brand including Sub-Zero. Every visit starts with a free estimate.",
+  "lede": "Top Appliances Repair serves the Memorial area of Houston with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens, cooktops and ice makers, covering every major brand including Sub-Zero. Every visit starts with an upfront price.",
   "notes": [
    {
     "h": "West Houston along I-10 and Memorial Drive",
@@ -602,11 +602,11 @@
     "a": "Houston, Bellaire, The Heights and the Katy corridor."
    },
    {
-    "q": "Is the estimate free?",
-    "a": "Yes, and every repair is covered by our 90-day warranty on parts and labor."
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "You get the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit. The repair itself is covered by our 90-day warranty on parts and labor."
    }
   ],
-  "meta_description": "Appliance repair in Memorial, Houston TX: Sub-Zero and Thermador built-ins, wine storage and laundry. Same-day service, free estimate first.",
+  "meta_description": "Appliance repair in Memorial, Houston TX: Sub-Zero and Thermador built-ins, wine storage and laundry. Same-day service and upfront pricing before any work.",
   "nearby": [
    "houston",
    "bellaire",
@@ -617,7 +617,7 @@
  },
  "the-heights": {
   "title": "The Heights",
-  "lede": "Top Appliances Repair serves The Heights in Houston with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens, cooktops and ice makers, covering every major brand including Sub-Zero. Every visit starts with a free estimate.",
+  "lede": "Top Appliances Repair serves The Heights in Houston with same-day appliance repair for refrigerators, washers, dryers, dishwashers, ovens, cooktops and ice makers, covering every major brand including Sub-Zero. Every visit starts with an upfront price.",
   "notes": [
    {
     "h": "Just northwest of downtown Houston",
@@ -647,10 +647,10 @@
    },
    {
     "q": "Is the repair warrantied?",
-    "a": "Yes, 90 days on parts and labor, and the estimate is always free."
+    "a": "Yes, 90 days on parts and labor. You also get the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
    }
   ],
-  "meta_description": "Appliance repair in The Heights, Houston TX: compact dishwashers, slide-in ranges, refrigerators and laundry. Same-day service, free estimate.",
+  "meta_description": "Appliance repair in The Heights, Houston TX: compact dishwashers, slide-in ranges, refrigerators and laundry. Same-day service, upfront pricing.",
   "nearby": [
    "houston",
    "bellaire",

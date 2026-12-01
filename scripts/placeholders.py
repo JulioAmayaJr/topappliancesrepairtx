@@ -70,7 +70,7 @@ def og_image():
     for line in ["Same-Day Appliance", "Repair in Houston, TX"]:
         d.text((80, y), line, font=font(66), fill="#FFFFFF")
         y += 80
-    d.text((80, y + 24), "Free estimate · Warranty on parts and labor · All major brands", font=font(30, 600, 100), fill="#7EBEC5")
+    d.text((80, y + 24), "Upfront pricing · Warranty on parts and labor · All major brands", font=font(30, 600, 100), fill="#7EBEC5")
     im.convert("RGB").save(OUT / "og-default.png", "PNG", optimize=True)
     print("wrote og-default")
 

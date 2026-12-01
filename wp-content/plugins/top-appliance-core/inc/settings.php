@@ -18,6 +18,15 @@ function top_settings_sections(): array {
 				'price_range'   => array( 'Price range (schema)', 'text', 'Optional, e.g. $$. Leave empty if unsure.' ),
 			),
 		),
+		'pricing'  => array(
+			'title'  => 'Pricing & policies',
+			'fields' => array(
+				'service_call_fee'   => array( 'Service call fee ($)', 'text', 'Charged only when the customer declines the repair after the diagnosis. Example: 65' ),
+				'payment_methods'    => array( 'Payment methods', 'text', 'Comma separated, as they should read on the site. Example: card, Zelle' ),
+				'cancellation_hours' => array( 'Free cancellation (hours)', 'number', 'Notice needed to cancel or reschedule at no charge. Example: 6' ),
+				'parts_deposit'      => array( 'Special-order parts deposit', 'text', 'Range as it should read, e.g. $150 to $200. Non-refundable.' ),
+			),
+		),
 		'address'  => array(
 			'title'  => 'Address & location',
 			'fields' => array(

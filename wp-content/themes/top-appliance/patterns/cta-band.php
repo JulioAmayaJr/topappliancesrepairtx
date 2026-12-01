@@ -20,7 +20,7 @@
 <!-- /wp:heading -->
 
 <!-- wp:paragraph -->
-<p>Same-day repair across Houston, with a free estimate before any work starts.</p>
+<p>Same-day repair across Houston, with an upfront price before any work starts.</p>
 <!-- /wp:paragraph --></div>
 <!-- /wp:group -->
 

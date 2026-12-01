@@ -77,7 +77,7 @@ switch ( $section ) {
 		if ( ! $others ) {
 			return;
 		}
-		$open( 'ta-section--tint ta-svc-related', 'Other services', 'Other appliances we repair', 'Same-day service, a free estimate and a warranty on parts and labor for every appliance below.' );
+		$open( 'ta-section--tint ta-svc-related', 'Other services', 'Other appliances we repair', 'Same-day service, an upfront price and a warranty on parts and labor for every appliance below.' );
 		echo '<ul class="ta-services ta-services--compact">';
 		foreach ( $others as $s ) {
 			printf(
@@ -97,7 +97,7 @@ switch ( $section ) {
 		if ( ! $rows ) {
 			return;
 		}
-		$open( 'ta-svc-costs', 'Repair costs', sprintf( 'Typical %s repair costs', $lower ), 'Every visit starts with a free estimate, so you know the exact price before any work begins.' );
+		$open( 'ta-svc-costs', 'Repair costs', sprintf( 'Typical %s repair costs', $lower ), 'Every visit starts with an upfront price, so you know the exact cost before any work begins.' );
 		echo '<div class="ta-costs"><table><caption class="screen-reader-text">' . esc_html( sprintf( 'Typical %s repair costs', $lower ) ) . '</caption><thead><tr><th scope="col">Repair</th><th scope="col">Typical range</th><th scope="col">Notes</th></tr></thead><tbody>';
 		foreach ( $rows as $r ) {
 			printf( '<tr><th scope="row">%s</th><td>%s</td><td>%s</td></tr>', esc_html( $r['repair'] ), esc_html( $r['range'] ), esc_html( $r['note'] ?? '' ) );

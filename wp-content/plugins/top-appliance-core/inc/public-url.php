@@ -81,6 +81,36 @@ add_action( 'template_redirect', function () {
 	exit;
 } );
 
+/**
+ * Pricing and booking policy as plain sentences, from Business Info.
+ * Used by both llms.txt and llms-full.txt so the two never drift apart.
+ */
+function top_llms_policy_lines(): array {
+	$lines = array();
+	$fee   = trim( (string) top_biz( 'service_call_fee' ) );
+	$pay   = trim( (string) top_biz( 'payment_methods' ) );
+	$hours = trim( (string) top_biz( 'cancellation_hours' ) );
+	$dep   = trim( (string) top_biz( 'parts_deposit' ) );
+	$days  = (int) top_biz( 'warranty_days' );
+	$lines[] = 'Diagnosis and pricing: the technician diagnoses the appliance at your home and gives you the price of the repair before any work begins.';
+	if ( $fee ) {
+		$lines[] = 'Service call fee: $' . ltrim( $fee, '$' ) . ', charged only if you decide not to go ahead with the repair after the diagnosis.';
+	}
+	if ( $days ) {
+		$lines[] = 'Warranty: ' . $days . ' days on the parts we install and the labor we perform.';
+	}
+	if ( $pay ) {
+		$lines[] = 'Payment methods: ' . $pay . '.';
+	}
+	if ( $hours ) {
+		$lines[] = 'Cancellations: an appointment can be cancelled or rescheduled at no charge with at least ' . $hours . ' hours of notice.';
+	}
+	if ( $dep ) {
+		$lines[] = 'Special-order parts: a deposit of ' . $dep . ' is required, depending on the part, and it is not refundable if you cancel.';
+	}
+	return $lines;
+}
+
 function top_llms_txt(): string {
 	$base  = top_public_base();
 	$data  = top_nav_data();
@@ -92,7 +122,7 @@ function top_llms_txt(): string {
 	$lines   = array();
 	$lines[] = '# ' . $name;
 	$lines[] = '';
-	$lines[] = '> ' . $name . ' is a local appliance repair company in Houston, TX. We repair refrigerators, washers, dryers, dishwashers, stoves, ovens, cooktops, microwaves, freezers, ice makers and garbage disposals for all major brands, including Sub-Zero, with same-day service, a free estimate before any work starts' . ( $days ? ' and a ' . $days . '-day warranty on parts and labor' : '' ) . '.';
+	$lines[] = '> ' . $name . ' is a local appliance repair company in Houston, TX. We repair refrigerators, washers, dryers, dishwashers, stoves, ovens, cooktops, microwaves, freezers, ice makers and garbage disposals for all major brands, including Sub-Zero, with same-day service and the price of the repair given before any work starts' . ( $days ? ', backed by a ' . $days . '-day warranty on parts and labor' : '' ) . '.';
 	$lines[] = '';
 	if ( $phone ) {
 		$lines[] = '- Phone: ' . $phone;
@@ -111,6 +141,12 @@ function top_llms_txt(): string {
 		$lines[] = '- Hours: ' . implode( '; ', $hours );
 	}
 	$lines[] = '- Website: ' . $base . '/';
+	$lines[] = '';
+	$lines[] = '## Pricing and policies';
+	$lines[] = '';
+	foreach ( top_llms_policy_lines() as $line ) {
+		$lines[] = '- ' . $line;
+	}
 	$lines[] = '';
 	$lines[] = '## Services';
 	$lines[] = '';
@@ -178,9 +214,16 @@ function top_llms_full_txt(): string {
 		$l[] = 'Hours: ' . implode( ', ', array_map( fn( $d ) => TOP_DAYS[ $d ][1], $g['days'] ) ) . ' ' . $g['open'] . '–' . $g['close'];
 	}
 	$l[] = 'Website: ' . $base . '/';
-	$l[] = 'Service model: in-home residential appliance repair, same-day visits, free estimate before any work'
+	$l[] = 'Service model: in-home residential appliance repair, same-day visits, the repair price given before any work'
 		. ( $days ? ', ' . $days . '-day warranty on parts and labor' : '' ) . '.';
 	$l[] = 'Independent repair company: not affiliated with or endorsed by any appliance manufacturer.';
+	$l[] = '';
+
+	$l[] = '## Pricing, payment and cancellations';
+	$l[] = '';
+	foreach ( top_llms_policy_lines() as $line ) {
+		$l[] = $line;
+	}
 	$l[] = '';
 
 	$l[] = '## Services';

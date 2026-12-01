@@ -3,7 +3,7 @@
  * Title: Trust bar
  * Slug: top-appliance/trust-bar
  * Categories: top-sections
- * Description: Same-day, warranty, years of experience and free estimate (numbers from Business Info).
+ * Description: Same-day, warranty, years of experience and upfront pricing (numbers from Business Info).
  * Viewport Width: 1440
  */
 ?>

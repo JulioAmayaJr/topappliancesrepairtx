@@ -40,7 +40,7 @@
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->
-<li><strong>Free estimate.</strong> You know the cost before any work starts, and you decide.</li>
+<li><strong>Upfront pricing.</strong> You know the cost before any work starts, and you decide. A $65 service call fee applies only if you decide not to go ahead.</li>
 <!-- /wp:list-item -->
 
 <!-- wp:list-item -->

@@ -85,20 +85,20 @@ Hours: Monday–Friday 9:00 AM – 5:00 PM; Saturday 9:00 AM – 3:00 PM; Sunday
 ## Short description (250 characters)
 
 ```
-Top Appliances Repair is a Houston appliance repair company serving Houston, Katy, Sugar Land, Cypress and nearby cities. Same-day repairs for refrigerators, washers, dryers, dishwashers and ovens, with a free estimate and a 90-day warranty.
+Top Appliances Repair is a Houston appliance repair company serving Houston, Katy, Sugar Land, Cypress and nearby cities. Same-day repairs for refrigerators, washers, dryers, dishwashers and ovens, with upfront pricing and a 90-day warranty.
 ```
 
-*(239 characters)*
+*(241 characters)*
 
 ## Long description (750 characters)
 
 ```
-Top Appliances Repair is a local appliance repair company based in southwest Houston, Texas. We repair refrigerators, freezers, ice makers, washers, dryers, dishwashers, stoves, ovens, cooktops, microwaves and garbage disposals in homes across Houston, Katy, Cinco Ranch, Sugar Land, Richmond, Fulshear, Cypress, Jersey Village, Tomball, Hockley, Spring, The Woodlands, Bellaire, Memorial and The Heights.
+Top Appliances Repair is a local appliance repair company based in southwest Houston, TX. We repair refrigerators, freezers, ice makers, washers, dryers, dishwashers, stoves, ovens, cooktops, microwaves and garbage disposals in homes across Houston, Katy, Cinco Ranch, Sugar Land, Richmond, Cypress, Spring, The Woodlands, Bellaire, Memorial and nearby cities.
 
-Our technicians work on all major brands, from Whirlpool, Samsung, LG, GE and Maytag to built-in and professional equipment from Sub-Zero, Thermador, Viking, Bosch and KitchenAid. Every visit starts with a free estimate before any work begins, most repairs are completed the same day, and the parts and labor we provide carry a 90-day warranty.
+Our technicians work on all major brands, from Whirlpool, Samsung, LG, GE and Maytag to built-in equipment from Sub-Zero, Thermador, Viking and Bosch. Most repairs are completed the same day and carry a 90-day warranty on parts and labor. You get the price of the repair before any work begins; a $65 service call fee applies only if you decide not to go ahead. We accept card and Zelle.
 ```
 
-*(748 characters)*
+*(749 characters)*
 
 > **Note:** Top Appliances Repair is an independent repair company and is not affiliated
 > with or endorsed by any appliance manufacturer. Keep that wording out of directory

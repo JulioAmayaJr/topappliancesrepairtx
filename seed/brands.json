@@ -1,7 +1,7 @@
 {
  "sub-zero": {
   "title": "Sub-Zero",
-  "lede": "Top Appliances Repair services Sub-Zero built-in refrigerators, freezers, wine storage and undercounter units across Houston and nearby cities. We come out the same day, give you a free estimate before any work starts and cover the repair with a 90-day warranty on parts and labor.",
+  "lede": "Top Appliances Repair services Sub-Zero built-in refrigerators, freezers, wine storage and undercounter units across Houston and nearby cities. We come out the same day, give you an upfront price before any work starts and cover the repair with a 90-day warranty on parts and labor.",
   "appliances": [
    "refrigerator-repair",
    "freezer-repair",
@@ -53,15 +53,15 @@
     "a": "Roughly twice a year, and more often in a home with pets. A clogged condenser is one of the most common reasons a Sub-Zero runs warm or triggers a service alarm in Houston's heat."
    },
    {
-    "q": "Is the estimate free?",
-    "a": "Yes. The technician diagnoses the unit and gives you a free estimate before any work begins, so you decide with the price in front of you."
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "The technician diagnoses the unit and gives you the price of the repair before any work begins, so you decide with the price in front of you. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
    }
   ],
-  "meta_description": "Sub-Zero repair in Houston, TX: built-in refrigerators, freezers, wine storage and ice makers. Same-day service, free estimate, 90-day warranty."
+  "meta_description": "Sub-Zero repair in Houston, TX: built-in refrigerators, freezers, wine storage and ice makers. Same-day service, upfront pricing, 90-day warranty."
  },
  "whirlpool": {
   "title": "Whirlpool",
-  "lede": "Top Appliances Repair fixes Whirlpool refrigerators, washers, dryers, dishwashers, ranges and microwaves across Houston and nearby cities, with same-day service, a free estimate before any work starts and a 90-day warranty on parts and labor.",
+  "lede": "Top Appliances Repair fixes Whirlpool refrigerators, washers, dryers, dishwashers, ranges and microwaves across Houston and nearby cities, with same-day service, an upfront price before any work starts and a 90-day warranty on parts and labor.",
   "appliances": [
    "refrigerator-repair",
    "washer-repair",
@@ -125,7 +125,7 @@
  },
  "ge": {
   "title": "GE",
-  "lede": "Top Appliances Repair services GE, GE Profile, Café and Monogram appliances across Houston and nearby cities — refrigerators, laundry, dishwashers, ranges, cooktops and microwaves — with same-day visits, a free estimate and a 90-day warranty on parts and labor.",
+  "lede": "Top Appliances Repair services GE, GE Profile, Café and Monogram appliances across Houston and nearby cities — refrigerators, laundry, dishwashers, ranges, cooktops and microwaves — with same-day visits, upfront pricing and a 90-day warranty on parts and labor.",
   "appliances": [
    "refrigerator-repair",
    "washer-repair",
@@ -182,15 +182,15 @@
     "a": "Yes. Uneven baking usually traces back to a weak bake element, a drifting oven sensor or a convection fan that has stopped. We test the actual cavity temperature rather than trusting the display."
    },
    {
-    "q": "Is the estimate free?",
-    "a": "Yes. You get a free estimate before any work starts, and the repair carries a 90-day warranty on parts and labor."
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "You get the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit. The repair itself carries our 90-day warranty on parts and labor."
    }
   ],
-  "meta_description": "GE appliance repair in Houston, TX: Profile, Café and Monogram refrigerators, ovens, laundry and ice makers. Same-day service, free estimate."
+  "meta_description": "GE appliance repair in Houston, TX: Profile, Café and Monogram refrigerators, ovens, laundry and ice makers. Same-day service, upfront pricing."
  },
  "samsung": {
   "title": "Samsung",
-  "lede": "Top Appliances Repair fixes Samsung refrigerators, washers, dryers, dishwashers, ranges and microwaves across Houston and nearby cities. Same-day service, a free estimate before any work starts and a 90-day warranty on parts and labor.",
+  "lede": "Top Appliances Repair fixes Samsung refrigerators, washers, dryers, dishwashers, ranges and microwaves across Houston and nearby cities. Same-day service, an upfront price before any work starts and a 90-day warranty on parts and labor.",
   "appliances": [
    "refrigerator-repair",
    "washer-repair",
@@ -250,11 +250,11 @@
     "a": "Yes, every repair carries our 90-day warranty on the parts we install and the labor."
    }
   ],
-  "meta_description": "Samsung repair in Houston, TX: refrigerators, ice makers, washers, dryers and ranges. Same-day service, free estimate and a 90-day warranty."
+  "meta_description": "Samsung repair in Houston, TX: refrigerators, ice makers, washers, dryers and ranges. Same-day service, upfront pricing and a 90-day warranty."
  },
  "lg": {
   "title": "LG",
-  "lede": "Top Appliances Repair services LG refrigerators, washers, dryers, dishwashers, ranges and microwaves across Houston and nearby cities, with same-day visits, a free estimate before any work starts and a 90-day warranty on parts and labor.",
+  "lede": "Top Appliances Repair services LG refrigerators, washers, dryers, dishwashers, ranges and microwaves across Houston and nearby cities, with same-day visits, an upfront price before any work starts and a 90-day warranty on parts and labor.",
   "appliances": [
    "refrigerator-repair",
    "washer-repair",
@@ -289,7 +289,7 @@
    },
    {
     "h": "Honest advice when a sealed-system repair is large",
-    "p": "A failed compressor is a major repair. We tell you what it costs against the value of the unit before you commit, and the estimate is free either way."
+    "p": "A failed compressor is a major repair. We tell you what it costs against the value of the unit before you commit, so you decide with the real number in front of you."
    }
   ],
   "faqs": [
@@ -314,11 +314,11 @@
     "a": "Yes. Tell us both are acting up when you book and the technician brings parts for the pair, so one visit covers it."
    }
   ],
-  "meta_description": "LG repair in Houston, TX: refrigerators, linear compressors, direct-drive washers, dryers and ranges. Same-day service and a free estimate today."
+  "meta_description": "LG repair in Houston, TX: refrigerators, linear compressors, direct-drive washers, dryers and ranges. Same-day service and an upfront price the same day."
  },
  "bosch": {
   "title": "Bosch",
-  "lede": "Top Appliances Repair services Bosch dishwashers, refrigerators, compact laundry, wall ovens and cooktops across Houston and nearby cities, with same-day visits, a free estimate before any work starts and a 90-day warranty on parts and labor.",
+  "lede": "Top Appliances Repair services Bosch dishwashers, refrigerators, compact laundry, wall ovens and cooktops across Houston and nearby cities, with same-day visits, an upfront price before any work starts and a 90-day warranty on parts and labor.",
   "appliances": [
    "dishwasher-repair",
    "refrigerator-repair",
@@ -373,15 +373,15 @@
     "a": "Yes. We service Bosch compact laundry, including condenser dryers, as well as Bosch wall ovens and cooktops."
    },
    {
-    "q": "Is the estimate free?",
-    "a": "Yes. The technician diagnoses the appliance and gives you a free estimate before any work starts."
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "The technician diagnoses the appliance and gives you the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
    }
   ],
-  "meta_description": "Bosch repair in Houston, TX: dishwashers that will not drain or dry, compact laundry, wall ovens and cooktops. Same-day service, free estimate."
+  "meta_description": "Bosch repair in Houston, TX: dishwashers that will not drain or dry, compact laundry, wall ovens and cooktops. Same-day service, upfront pricing."
  },
  "thermador": {
   "title": "Thermador",
-  "lede": "Top Appliances Repair services Thermador professional ranges, cooktops, wall ovens, dishwashers and built-in refrigeration across Houston and nearby cities, with same-day visits, a free estimate and a 90-day warranty on parts and labor.",
+  "lede": "Top Appliances Repair services Thermador professional ranges, cooktops, wall ovens, dishwashers and built-in refrigeration across Houston and nearby cities, with same-day visits, upfront pricing and a 90-day warranty on parts and labor.",
   "appliances": [
    "stove-oven-repair",
    "cooktop-repair",
@@ -436,14 +436,14 @@
    },
    {
     "q": "Do you offer same-day Thermador service?",
-    "a": "Yes, same-day visits are our standard across Houston and nearby cities, with a free estimate before any work starts."
+    "a": "Yes, same-day visits are our standard across Houston and nearby cities, with an upfront price before any work starts."
    }
   ],
-  "meta_description": "Thermador repair in Houston, TX: pro ranges, induction cooktops, wall ovens, dishwashers and built-in refrigeration. Same-day service, free estimate."
+  "meta_description": "Thermador repair in Houston, TX: pro ranges, induction cooktops, wall ovens, dishwashers and built-in refrigeration. Same-day service, upfront pricing."
  },
  "kitchenaid": {
   "title": "KitchenAid",
-  "lede": "Top Appliances Repair services KitchenAid dishwashers, ranges, wall ovens, refrigerators, microwaves and ice makers across Houston and nearby cities, with same-day visits, a free estimate and a 90-day warranty on parts and labor.",
+  "lede": "Top Appliances Repair services KitchenAid dishwashers, ranges, wall ovens, refrigerators, microwaves and ice makers across Houston and nearby cities, with same-day visits, upfront pricing and a 90-day warranty on parts and labor.",
   "appliances": [
    "dishwasher-repair",
    "stove-oven-repair",
@@ -503,11 +503,11 @@
     "a": "Every repair is covered by our 90-day warranty on parts and labor."
    }
   ],
-  "meta_description": "KitchenAid repair in Houston, TX: dishwashers, wall ovens, ranges, refrigerators and ice makers. Same-day service and a free estimate before work."
+  "meta_description": "KitchenAid repair in Houston, TX: dishwashers, wall ovens, ranges, refrigerators and ice makers. Same-day service and an upfront price before work."
  },
  "jenn-air": {
   "title": "Jenn-Air",
-  "lede": "Top Appliances Repair services Jenn-Air downdraft cooktops, ranges, wall ovens, built-in refrigeration and dishwashers across Houston and nearby cities, with same-day visits, a free estimate and a 90-day warranty on parts and labor.",
+  "lede": "Top Appliances Repair services Jenn-Air downdraft cooktops, ranges, wall ovens, built-in refrigeration and dishwashers across Houston and nearby cities, with same-day visits, upfront pricing and a 90-day warranty on parts and labor.",
   "appliances": [
    "cooktop-repair",
    "stove-oven-repair",
@@ -561,15 +561,15 @@
     "a": "Yes. Uneven baking usually comes from a drifting oven sensor, a failing element or a convection fan that has stopped turning."
    },
    {
-    "q": "Is the estimate free?",
-    "a": "Yes, you get a free estimate before any work begins and the repair carries a 90-day warranty."
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "You get the price of the repair before any work begins. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit. The repair itself carries our 90-day warranty on parts and labor."
    }
   ],
-  "meta_description": "Jenn-Air repair in Houston, TX: downdraft cooktops, ranges, wall ovens and built-in refrigeration. Same-day service and a free estimate before work."
+  "meta_description": "Jenn-Air repair in Houston, TX: downdraft cooktops, ranges, wall ovens and built-in refrigeration. Same-day service and an upfront price before work."
  },
  "maytag": {
   "title": "Maytag",
-  "lede": "Top Appliances Repair services Maytag washers, dryers, refrigerators, dishwashers and ranges across Houston and nearby cities, with same-day visits, a free estimate before any work starts and a 90-day warranty on parts and labor.",
+  "lede": "Top Appliances Repair services Maytag washers, dryers, refrigerators, dishwashers and ranges across Houston and nearby cities, with same-day visits, an upfront price before any work starts and a 90-day warranty on parts and labor.",
   "appliances": [
    "washer-repair",
    "dryer-repair",
@@ -631,7 +631,7 @@
  },
  "kenmore": {
   "title": "Kenmore",
-  "lede": "Top Appliances Repair services Kenmore refrigerators, washers, dryers, dishwashers and ranges across Houston and nearby cities, with same-day visits, a free estimate before any work starts and a 90-day warranty on parts and labor.",
+  "lede": "Top Appliances Repair services Kenmore refrigerators, washers, dryers, dishwashers and ranges across Houston and nearby cities, with same-day visits, an upfront price before any work starts and a 90-day warranty on parts and labor.",
   "appliances": [
    "refrigerator-repair",
    "washer-repair",
@@ -683,18 +683,18 @@
    },
    {
     "q": "Is an older Kenmore worth repairing?",
-    "a": "Often yes. Many Kenmore units are mechanically simple and the common failures — pumps, belts, elements, thermostats and switches — are affordable repairs. The free estimate lets you compare before deciding."
+    "a": "Often yes. Many Kenmore units are mechanically simple and the common failures — pumps, belts, elements, thermostats and switches — are affordable repairs. The upfront price lets you compare before deciding."
    },
    {
     "q": "Do you offer same-day Kenmore service?",
     "a": "Yes, same-day visits are standard across Houston and nearby cities."
    }
   ],
-  "meta_description": "Kenmore repair in Houston, TX: washers, dryers, refrigerators and dishwashers, including older models. Same-day service and a free estimate."
+  "meta_description": "Kenmore repair in Houston, TX: washers, dryers, refrigerators and dishwashers, including older models. Same-day service and an upfront price."
  },
  "viking": {
   "title": "Viking",
-  "lede": "Top Appliances Repair services Viking professional ranges, cooktops, wall ovens, built-in refrigeration and dishwashers across Houston and nearby cities, with same-day visits, a free estimate and a 90-day warranty on parts and labor.",
+  "lede": "Top Appliances Repair services Viking professional ranges, cooktops, wall ovens, built-in refrigeration and dishwashers across Houston and nearby cities, with same-day visits, upfront pricing and a 90-day warranty on parts and labor.",
   "appliances": [
    "stove-oven-repair",
    "cooktop-repair",
@@ -749,14 +749,14 @@
    },
    {
     "q": "Do you offer same-day service for Viking appliances?",
-    "a": "Yes, and you get a free estimate before any work starts."
+    "a": "Yes, and you get an upfront price before any work starts."
    }
   ],
-  "meta_description": "Viking repair in Houston, TX: professional ranges, cooktops, wall ovens and built-in refrigeration. Same-day service and a free estimate before work."
+  "meta_description": "Viking repair in Houston, TX: professional ranges, cooktops, wall ovens and built-in refrigeration. Same-day service and an upfront price before work."
  },
  "amana": {
   "title": "Amana",
-  "lede": "Top Appliances Repair services Amana refrigerators, washers, dryers, ranges and dishwashers across Houston and nearby cities, with same-day visits, a free estimate before any work starts and a 90-day warranty on parts and labor.",
+  "lede": "Top Appliances Repair services Amana refrigerators, washers, dryers, ranges and dishwashers across Houston and nearby cities, with same-day visits, an upfront price before any work starts and a 90-day warranty on parts and labor.",
   "appliances": [
    "refrigerator-repair",
    "washer-repair",
@@ -808,18 +808,18 @@
    },
    {
     "q": "Is an older Amana worth repairing?",
-    "a": "Often yes, because the typical repairs are inexpensive parts. The estimate is free, so you can compare the repair with a replacement before deciding."
+    "a": "Often yes, because the typical repairs are inexpensive parts. You get the repair price before any work starts, so you can compare it with a replacement before deciding."
    },
    {
     "q": "What warranty do repairs carry?",
     "a": "Every repair is covered by our 90-day warranty on parts and labor."
    }
   ],
-  "meta_description": "Amana repair in Houston, TX: refrigerators, freezers, washers, dryers and ranges. Same-day service, free estimate and a 90-day parts warranty."
+  "meta_description": "Amana repair in Houston, TX: refrigerators, freezers, washers, dryers and ranges. Same-day service, upfront pricing and a 90-day parts warranty."
  },
  "admiral": {
   "title": "Admiral",
-  "lede": "Top Appliances Repair services Admiral refrigerators, washers, dryers and ranges across Houston and nearby cities. These are older machines, so we start with an honest diagnosis and a free estimate before any work begins.",
+  "lede": "Top Appliances Repair services Admiral refrigerators, washers, dryers and ranges across Houston and nearby cities. These are older machines, so we start with an honest diagnosis and an upfront price before any work begins.",
   "appliances": [
    "refrigerator-repair",
    "washer-repair",
@@ -857,7 +857,7 @@
   "faqs": [
    {
     "q": "Do you still repair Admiral appliances?",
-    "a": "Yes. We service Admiral refrigerators, washers, dryers and ranges in Houston and nearby cities, starting with a diagnosis and a free estimate."
+    "a": "Yes. We service Admiral refrigerators, washers, dryers and ranges in Houston and nearby cities, starting with a diagnosis and an upfront price."
    },
    {
     "q": "Can you still get Admiral parts?",
@@ -868,19 +868,19 @@
     "a": "It depends on which part failed. Belts, switches, elements, thermostats and pumps are affordable repairs worth doing. A failed sealed system or transmission on a machine this old usually is not, and we will tell you so."
    },
    {
-    "q": "Do you charge for the diagnosis?",
-    "a": "The estimate is free. The technician diagnoses the appliance and gives you the price before any work starts."
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "The technician diagnoses the appliance and gives you the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
    },
    {
     "q": "How quickly can you come out?",
     "a": "Same-day service is our standard across Houston and nearby cities."
    }
   ],
-  "meta_description": "Admiral appliance repair in Houston, TX: refrigerators, washers, dryers and ranges, including older models. Free estimate and honest advice first."
+  "meta_description": "Admiral appliance repair in Houston, TX: refrigerators, washers, dryers and ranges, including older models. Upfront pricing and honest advice first."
  },
  "thor": {
   "title": "Thor",
-  "lede": "Top Appliances Repair services Thor Kitchen professional-style ranges, rangetops, cooktops and wall ovens across Houston and nearby cities, with same-day visits, a free estimate before any work starts and a 90-day warranty on parts and labor.",
+  "lede": "Top Appliances Repair services Thor Kitchen professional-style ranges, rangetops, cooktops and wall ovens across Houston and nearby cities, with same-day visits, an upfront price before any work starts and a 90-day warranty on parts and labor.",
   "appliances": [
    "stove-oven-repair",
    "cooktop-repair",
@@ -933,10 +933,10 @@
     "a": "Yes, gas, electric and dual-fuel configurations, including the oven elements and sensors on the electric side."
    },
    {
-    "q": "Is the estimate free?",
-    "a": "Yes, and every repair carries our 90-day warranty on parts and labor."
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "You get the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit. The repair itself carries our 90-day warranty on parts and labor."
    }
   ],
-  "meta_description": "Thor Kitchen repair in Houston, TX: pro-style gas ranges, rangetops, cooktops and wall ovens. Same-day service and a free estimate before any work."
+  "meta_description": "Thor Kitchen repair in Houston, TX: pro-style gas ranges, rangetops, cooktops and wall ovens. Same-day service and an upfront price before any work."
  }
 }

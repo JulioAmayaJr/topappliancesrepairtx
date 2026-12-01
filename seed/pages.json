@@ -3,15 +3,15 @@
   "title": "About Top Appliances Repair",
   "h1": "About Top Appliances Repair",
   "meta_title": "About Us | Top Appliances Repair Houston, TX",
-  "meta_description": "Top Appliances Repair is a Houston appliance repair company: same-day service, a free estimate before any work and a 90-day parts and labor warranty.",
+  "meta_description": "Top Appliances Repair is a Houston appliance repair company: same-day service, an upfront price before any work and a 90-day parts and labor warranty.",
   "faqs": [
    {
     "q": "Where is Top Appliances Repair based?",
     "a": "Our shop is on South Kirkwood Road in southwest Houston, in the 77072 area. Technicians are dispatched from there across Houston and the surrounding cities."
    },
    {
-    "q": "Do you charge for coming out to look at the appliance?",
-    "a": "The estimate is free. The technician diagnoses the appliance at your home and gives you the price before any work starts, and you are free to decline."
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "The technician diagnoses the appliance at your home and gives you the price of the repair before any work starts, and you are free to decline. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
    },
    {
     "q": "What warranty do your repairs have?",
@@ -35,7 +35,28 @@
   "title": "Terms of Service",
   "h1": "Terms of Service",
   "meta_title": "Terms of Service | Top Appliances Repair",
-  "meta_description": "Terms of service for Top Appliances Repair in Houston, TX: free estimates, approvals, parts, the 90-day warranty, payment, safety and liability.",
+  "meta_description": "Terms of service for Top Appliances Repair in Houston, TX: upfront pricing, approvals, parts, the 90-day warranty, payment, safety and liability.",
   "faqs": []
+ },
+ "contact": {
+  "title": "Contact Us",
+  "faqs": [
+   {
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "The technician diagnoses the appliance at your home and gives you the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
+   },
+   {
+    "q": "What payment methods do you accept?",
+    "a": "We accept payment by card and by Zelle. Payment is due when the repair is completed."
+   },
+   {
+    "q": "Can I cancel or reschedule my appointment?",
+    "a": "Yes. You can cancel or reschedule at no charge by telling us at least 6 hours before the start of your arrival window."
+   },
+   {
+    "q": "How soon can a technician come out?",
+    "a": "Same-day visits are our standard across Houston and the nearby cities. Call or send the form and we will confirm a window with you."
+   }
+  ]
  }
 }

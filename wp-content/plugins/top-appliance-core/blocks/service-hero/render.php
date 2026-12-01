@@ -28,7 +28,7 @@ $days     = (int) top_biz( 'warranty_days' );
 				<?php if ( $days ) : ?>
 					<li><?php echo top_icon( 'shield', '', 22 ); ?><span><strong><?php echo esc_html( $days . '-day warranty' ); ?></strong> on parts and labor</span></li>
 				<?php endif; ?>
-				<li><?php echo top_icon( 'clipboard', '', 22 ); ?><span><strong>Free estimate</strong> before any work</span></li>
+				<li><?php echo top_icon( 'clipboard', '', 22 ); ?><span><strong>Upfront pricing</strong> before any work</span></li>
 			</ul>
 		</div>
 		<div class="ta-shero__form" id="book-form">

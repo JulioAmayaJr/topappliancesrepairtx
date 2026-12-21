@@ -166,6 +166,16 @@ function top_llms_txt(): string {
 		$lines[] = '- [' . $b['title'] . '](' . top_public_url( $b['url'] ) . ')';
 	}
 	$lines[] = '';
+	if ( ! empty( $data['brand_appliance'] ) ) {
+		$lines[] = '## Brand pages by appliance';
+		$lines[] = '';
+		$lines[] = 'Pages written for one brand and one appliance, with the faults specific to those models.';
+		$lines[] = '';
+		foreach ( $data['brand_appliance'] as $b ) {
+			$lines[] = '- [' . $b['title'] . '](' . top_public_url( $b['url'] ) . ')';
+		}
+		$lines[] = '';
+	}
 	$lines[] = '## Key pages';
 	$lines[] = '';
 	$lines[] = '- [All services](' . $base . '/services/)';
@@ -246,6 +256,17 @@ function top_llms_full_txt(): string {
 			. ( $post && $post->post_excerpt ? ' — ' . $dec( $post->post_excerpt ) : '' );
 	}
 	$l[] = '';
+
+	if ( ! empty( $data['brand_appliance'] ) ) {
+		$l[] = '## Brand pages by appliance';
+		$l[] = '';
+		foreach ( $data['brand_appliance'] as $b ) {
+			$post = get_post( $b['id'] );
+			$l[]  = '- ' . $dec( $b['title'] ) . ' — ' . top_public_url( $b['url'] )
+				. ( $post && $post->post_excerpt ? ' — ' . $dec( $post->post_excerpt ) : '' );
+		}
+		$l[] = '';
+	}
 
 	$l[] = '## Service areas';
 	$l[] = '';

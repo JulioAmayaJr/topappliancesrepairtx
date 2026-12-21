@@ -1,0 +1,51 @@
+keyword,intent,target_url,priority,volume,notes
+sub zero refrigerator repair houston,brand+appliance,/brands/sub-zero/refrigerator-repair/,High,,"December page. More specific than the hub term ""sub zero repair houston"", which stays on /brands/sub-zero/."
+built in refrigerator repair houston,brand+appliance,/brands/sub-zero/refrigerator-repair/,Medium,,Unbranded but premium intent. The Sub-Zero page is the only one that covers built-ins properly.
+lg washer repair houston,brand+appliance,/brands/lg/washer-repair/,High,,"December page. The hub /brands/lg/ keeps the broader ""lg refrigerator repair houston"" from November."
+lg front load washer repair houston,brand+appliance,/brands/lg/washer-repair/,Medium,,Long tail for the same page; most LG washer calls in Houston are front-loaders.
+whirlpool dryer repair houston,brand+appliance,/brands/whirlpool/dryer-repair/,High,,"December page. Keeps clear of ""whirlpool washer repair houston"", which stays on the hub."
+ge refrigerator repair houston,brand+appliance,/brands/ge/refrigerator-repair/,High,,"December page. The hub keeps the generic ""ge appliance repair houston"" from November."
+ge profile refrigerator repair houston,brand+appliance,/brands/ge/refrigerator-repair/,Medium,,"Profile, Cafe and Monogram all share the architecture the page describes."
+samsung washer repair houston,brand+appliance,nuevo,High,,Next brand x appliance page. Samsung washers are the most common front-loaders we see.
+whirlpool refrigerator repair houston,brand+appliance,nuevo,High,,Next brand x appliance page. The Whirlpool hub currently carries only the washer term.
+samsung dryer repair houston,brand+appliance,nuevo,Medium,,Pair it with the Samsung washer page; stacked and WashTower units turn up together.
+ge dishwasher repair houston,brand+appliance,nuevo,Medium,,GE hub is already carrying three terms. Split this one off rather than adding a fourth.
+samsung dishwasher repair houston,brand+appliance,nuevo,Medium,,Distinct enough from the generic dishwasher page to deserve its own.
+thermador cooktop repair houston,brand+appliance,nuevo,Medium,,"Premium, and the gas cooktop photo already in seed/photos fits this page."
+viking range repair houston tx,brand+appliance,nuevo,Medium,,"November points ""viking range repair houston"" at the hub; build the page before taking this variant."
+kitchenaid refrigerator repair houston,brand+appliance,nuevo,Medium,,KitchenAid hub currently targets the dishwasher term only.
+maytag dryer repair houston,brand+appliance,nuevo,Medium,,Maytag hub targets the washer term; the dryer term is unclaimed.
+bosch washer repair houston,brand+appliance,nuevo,Low,,Lower volume. Worth it only once the higher-priority pages above exist.
+whirlpool dishwasher not draining,problem,/whirlpool-dishwasher-not-draining/,High,,December post. The generic /dishwasher-not-draining/ keeps the unbranded symptom term.
+ge oven not heating,problem,/ge-oven-not-heating/,High,,December post. The generic /oven-not-heating/ keeps the unbranded symptom term.
+lg refrigerator not cooling,problem,/lg-refrigerator-not-cooling/,High,,"December post. Covers the linear compressor warranty, which the generic post does not."
+ge refrigerator not cooling,problem,/ge-refrigerator-not-cooling/,High,,December post. Adaptive defrost and the start relay are the GE-specific angles.
+whirlpool dryer not heating,problem,/whirlpool-dryer-not-heating/,High,,"December post. Built around the AF airflow code, which the generic dryer post does not cover."
+samsung washer not spinning,problem,/samsung-washer-not-spinning/,High,,"December post. No generic ""washer not spinning"" article exists, so nothing to cannibalise."
+sub zero refrigerator not cooling,problem,/sub-zero-refrigerator-not-cooling/,Medium,,December post. Dual refrigeration and the one-warm-compartment symptom.
+lg linear compressor failure,problem,/lg-refrigerator-not-cooling/,Medium,,Secondary term for the same post. High commercial intent because of the parts warranty.
+samsung refrigerator not cooling,problem,nuevo,High,,Highest-volume brand problem term still unwritten. Next blog batch.
+whirlpool washer not draining,problem,nuevo,Medium,,"Link it to the generic washing machine post, not to the Whirlpool dishwasher one."
+lg dryer not heating,problem,nuevo,Medium,,Pair with the LG washer page so the LG cluster covers the laundry pair.
+bosch dishwasher not draining,problem,nuevo,Medium,,"Bosch already has the ""not drying"" post; keep the two clearly on different symptoms."
+samsung dryer not heating,problem,nuevo,Medium,,Write after the Samsung dryer page so the post has somewhere to point.
+lg washer oe error code,error code,/lg-washer-oe-error-code/,High,,December post. Verified against LG support: OE is the drain error.
+whirlpool dryer af code,error code,/brands/whirlpool/dryer-repair/,Medium,,Verified against Whirlpool product help: AF is restricted airflow. Covered on the page.
+whirlpool dryer pf code,error code,/brands/whirlpool/dryer-repair/,Low,,Verified against Whirlpool product help: PF is a power failure during the cycle.
+lg washer ue error,error code,nuevo,Medium,,"Verified: unbalanced load. Deserves its own post, not a second target on the OE one."
+lg washer le error code,error code,nuevo,Low,,Verified: motor locked or overloaded. Group with UE and IE in one LG codes post.
+lg washer ie error code,error code,nuevo,Low,,Verified: water supply / fill timeout. Group with UE and LE.
+samsung washer error codes,error code,nuevo,Medium,,Hub-style post. Confirm each code against Samsung support before publishing any of them.
+bosch dishwasher e24 error,error code,nuevo,Medium,,Drainage error. Verify against Bosch documentation before writing.
+lg refrigerator error codes,error code,nuevo,Low,,Same caution: LG fridge codes vary by model and region. Verify before publishing.
+refrigerator repair katy tx,local+service,/service-areas/katy/,High,,Covered by the appliance section of the area page. Split into a service x area page only if it stalls on page 2.
+washer repair cypress tx,local+service,/service-areas/cypress/,Medium,,"Same approach: area page first, dedicated page later if it earns one."
+dryer repair sugar land tx,local+service,/service-areas/sugar-land/,Medium,,Sugar Land is the third market and has no service-specific landing page yet.
+dishwasher repair spring tx,local+service,/service-areas/spring/,Medium,,Spring ranks for the generic term only; this adds the appliance qualifier.
+refrigerator repair tomball tx,local+service,/service-areas/tomball/,Medium,,Tomball is one of the thinner area pages. Worth strengthening its refrigerator section.
+oven repair memorial houston,local+service,/service-areas/memorial/,Medium,,"Memorial skews to built-in and premium ranges, which matches the Viking and Thermador pages."
+washer repair the heights houston,local+service,/service-areas/the-heights/,Low,,"Small but dense. Older homes, so laundry calls dominate."
+appliance repair jersey village 77040,local+service,/service-areas/jersey-village/,Low,,ZIP-qualified variant. The area page already lists 77040.
+appliance repair fulshear tx 77441,local+service,/service-areas/fulshear/,Low,,"Fast-growing and thinly covered. ZIP variant of the November term, not a replacement for it."
+dryer vent cleaning cypress tx,local+service,/service-areas/cypress/,Medium,,The dryer vent service has no local variants at all yet. Start with Cypress.
+same day appliance repair katy tx,local+service,/service-areas/katy/,Medium,,"Urgency qualifier. November points the bare ""same day appliance repair houston"" at /services/."

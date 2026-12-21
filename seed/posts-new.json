@@ -254,5 +254,293 @@
    }
   ],
   "focus_keyword": "bosch dishwasher not drying"
+ },
+ "whirlpool-dishwasher-not-draining": {
+  "slug": "whirlpool-dishwasher-not-draining",
+  "title": "Whirlpool Dishwasher Not Draining? Start Here",
+  "seo_title": "Whirlpool Dishwasher Not Draining? What To Check",
+  "meta_description": "Water left in your Whirlpool dishwasher? Usually the sump filter, a lost drain-hose high loop, a disposal knockout plug or the drain pump. What to check first.",
+  "excerpt": "Water standing in the tub after a cycle is nearly always one of four things on a Whirlpool, and three of them you can check yourself in about fifteen minutes.",
+  "image": "photo-appliance-repair-technician-houston-tx-16x9",
+  "date": "2026-12-01 07:00:00",
+  "faqs": [
+   {
+    "q": "Why is there water in the bottom of my Whirlpool dishwasher?",
+    "a": "Something in the drain path is stopping it. On a Whirlpool the four usual causes are a filter in the sump packed with grease and food, a drain hose that has lost its high loop under the counter, a garbage disposal fitted without its knockout plug removed, and a failed drain pump. Check them in that order — the first three cost nothing to look at."
+   },
+   {
+    "q": "How do I clean the filter in a Whirlpool dishwasher?",
+    "a": "Take out the lower rack, turn the cylindrical filter under the spray arm counter-clockwise and lift it out, then lift out the flat filter underneath it. Rinse both under hot running water with a soft brush — no wire brushes, they damage the mesh. Look into the sump underneath for glass, fruit stones or bones before you put it back, and make sure the filter locks in when you refit it."
+   },
+   {
+    "q": "What is a drain hose high loop and why does it matter?",
+    "a": "The drain hose has to rise up high under the countertop before it drops down to the disposal or the standpipe. That loop stops dirty sink water siphoning back into the dishwasher. If the hose has slipped out of its clip — which happens whenever the dishwasher is pulled out or someone works under the sink — water runs back in as fast as the pump sends it out."
+   },
+   {
+    "q": "My dishwasher stopped draining right after a new garbage disposal was installed. Is that related?",
+    "a": "Almost certainly. A new disposal comes with a solid knockout plug in the dishwasher inlet, and it has to be driven out before the drain hose is attached. If it was left in, the dishwasher has nowhere to send its water at all. The timing is the giveaway: the problem appears on the very first cycle after the disposal was fitted."
+   },
+   {
+    "q": "Can I run a dishwasher that will not drain?",
+    "a": "Not usefully, and not for long. Dishes will not come out clean because the machine is washing in dirty water, and standing water sits against the heating element and the door seal. Switch it off at the breaker, scoop the water out and work through the checks above."
+   },
+   {
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "The technician diagnoses the appliance at your home and gives you the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
+   }
+  ],
+  "focus_keyword": "whirlpool dishwasher not draining"
+ },
+ "ge-oven-not-heating": {
+  "slug": "ge-oven-not-heating",
+  "title": "GE Oven Not Heating? Here Is Where To Look",
+  "seo_title": "GE Oven Not Heating? Gas and Electric Causes",
+  "meta_description": "GE oven will not heat? On gas it is usually a weak glow-bar igniter; on electric a broken bake element, sensor or relay. What to check and when to call.",
+  "excerpt": "A GE oven that will not heat comes down to a handful of parts, and which ones depends on whether it is gas or electric. Here is how to tell them apart.",
+  "image": "photo-oven-heating-element-houston-tx-16x9",
+  "date": "2026-12-04 07:00:00",
+  "faqs": [
+   {
+    "q": "Why does my GE gas oven igniter glow but the burner never lights?",
+    "a": "Because the igniter is doing two jobs and only managing one. The current it draws while glowing is what holds the gas safety valve open, and as the igniter ages it still glows but no longer pulls enough current. You get the glow, a long wait and no flame. An igniter that takes more than about a minute to light the burner is already failing, even if the oven still works."
+   },
+   {
+    "q": "How do I know whether my GE oven element is broken?",
+    "a": "Set the oven to bake and look through the door after three or four minutes. A healthy bake element glows orange along its whole length. A section that stays dark, a visible split, a blister or a bright burn mark all mean the element has gone. If it looks perfect and the oven still will not heat, the fault is more likely the relay on the control board."
+   },
+   {
+    "q": "My GE oven stopped working right after I ran self-clean. What happened?",
+    "a": "Most likely a blown thermal fuse. Self-clean runs the cavity far hotter than baking, and a fuse protects the control area if that heat gets where it should not. The fuse is a cheap part, but it blew for a reason, so the cooling fan and the door latch should be checked at the same time rather than just replacing the fuse."
+   },
+   {
+    "q": "The oven display works and the light comes on, but there is no heat. Is that still a repair?",
+    "a": "Yes, and on an electric oven it is often a simple one. The lights, clock and convection fan run on 120 volts while the heating elements need both legs of the 240-volt breaker. One tripped leg leaves everything looking alive with no heat at all. Switch the double breaker fully off and back on before anything else."
+   },
+   {
+    "q": "Can I keep using the cooktop if the oven will not heat?",
+    "a": "On most GE ranges yes — the surface burners or elements are on a separate circuit from the oven. The exception is a gas range where you can smell gas, in which case stop using all of it and call your gas company from outside the house."
+   },
+   {
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "The technician diagnoses the appliance at your home and gives you the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
+   }
+  ],
+  "focus_keyword": "ge oven not heating"
+ },
+ "lg-refrigerator-not-cooling": {
+  "slug": "lg-refrigerator-not-cooling",
+  "title": "LG Refrigerator Not Cooling? Start With the Freezer",
+  "seo_title": "LG Refrigerator Not Cooling? Causes and Checks",
+  "meta_description": "LG fridge warm but freezer cold? That is airflow or defrost. Both warm and silent? That is the linear compressor, which LG often covers for ten years.",
+  "excerpt": "Whether the freezer is still cold splits an LG cooling fault in half — and tells you whether to expect an airflow repair or a linear compressor claim.",
+  "image": "photo-refrigerator-compressor-houston-tx-16x9",
+  "date": "2026-12-07 07:00:00",
+  "faqs": [
+   {
+    "q": "My LG freezer is cold but the refrigerator is warm. What does that mean?",
+    "a": "It means the sealed system is still working and the cold is not reaching the top. The usual causes are a failed evaporator fan, an evaporator coil frosted over because of a defrost fault, or a damper stuck shut. All three are ordinary repairs, and none of them involve the compressor — which is the good news in that symptom."
+   },
+   {
+    "q": "How do I know if the linear compressor has failed?",
+    "a": "Both compartments warm up together, and the refrigerator goes quiet. A working unit cycles on and off with an audible hum from the bottom back; a stopped compressor is silent except perhaps a click every few minutes as the start relay tries. Before paying for anything, find the model and serial number: LG has typically covered the linear compressor itself with a long parts warranty, often ten years on consumer models."
+   },
+   {
+    "q": "Is the LG linear compressor warranty worth checking?",
+    "a": "Always, and before the repair rather than after. LG’s coverage on the compressor part has historically been much longer than on the rest of the refrigerator, and it is usually separate from labor. Check your purchase paperwork or LG support with your model and serial number — it can change the economics of the repair entirely."
+   },
+   {
+    "q": "Why does frost keep coming back on the freezer wall?",
+    "a": "Because the defrost circuit is not keeping up. A defrost heater or sensor that has failed lets frost grow on the evaporator coil a little more each day until air can no longer pass through. Defrosting the unit by hand makes it work for a week or two and then it returns, which is the clearest sign the defrost system rather than the fan is the problem."
+   },
+   {
+    "q": "Can a dirty condenser stop an LG refrigerator cooling?",
+    "a": "It can certainly make one lose ground, especially in a Houston summer. A condenser matted with dust and pet hair cannot shed heat, so the compressor runs constantly and the compartments drift warm. It rarely stops cooling outright, but it is the cheapest thing to rule out and it shortens the life of everything else."
+   },
+   {
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "The technician diagnoses the appliance at your home and gives you the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
+   }
+  ],
+  "focus_keyword": "lg refrigerator not cooling"
+ },
+ "lg-washer-oe-error-code": {
+  "slug": "lg-washer-oe-error-code",
+  "title": "LG Washer OE Error Code: What It Means and How To Clear It",
+  "seo_title": "LG Washer OE Error Code: What It Means",
+  "meta_description": "OE on an LG washer is a drain error. Usually the pump filter, a kinked drain hose or a hose too deep in the standpipe. How to clear it safely, step by step.",
+  "excerpt": "OE means the washer could not empty the drum in time. It is a drain fault, not a motor fault, and three of its four causes are things you can clear yourself.",
+  "image": "photo-appliance-repair-technician-houston-tx-16x9",
+  "date": "2026-12-10 07:00:00",
+  "faqs": [
+   {
+    "q": "What does OE mean on an LG washing machine?",
+    "a": "OE is LG’s drain error: the washer could not empty the drum within the time its control allows. LG’s own guidance points at a drain hose that is kinked or clogged, or a blocked drain filter. It is not a motor or control fault — the machine filled and washed normally and then found water still in the tub."
+   },
+   {
+    "q": "How do I clear an OE error on my LG washer?",
+    "a": "Unplug the machine, open the small panel at the bottom front, drain the water out through the little hose next to the filter into a shallow tray, then unscrew the filter and rinse it. Clear the housing behind it and check the impeller turns freely. Refit the filter firmly, straighten the drain hose behind the machine, then run a rinse and spin to confirm the water leaves and stays gone."
+   },
+   {
+    "q": "Can the drain hose cause OE even if it looks fine?",
+    "a": "Yes, in two ways. It kinks where the washer is pushed back against the wall, which you often cannot see without pulling the machine out. And if it is pushed more than a few inches into the standpipe the washer siphons — water drains out and is pulled straight back in, so the tub never reads empty."
+   },
+   {
+    "q": "The drum is full and the door will not open. What now?",
+    "a": "Do not force it. Drain the machine through the small hose beside the pump filter at the bottom front, into a shallow tray, and the lock will usually release once the water is out and the pressure sensor reads empty. Forcing a locked door breaks the latch and puts several litres of water on the floor."
+   },
+   {
+    "q": "My LG shows a number instead of OE. Is it the same problem?",
+    "a": "It may well be. Some LG front-load models report the same drain condition as a numeric code rather than the letters OE, so the code list for your specific model is the thing to check. If the symptom is water left in the drum at the end of the cycle, treat it as a drain fault whatever the display calls it."
+   },
+   {
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "The technician diagnoses the appliance at your home and gives you the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
+   }
+  ],
+  "focus_keyword": "lg washer oe error code"
+ },
+ "whirlpool-dryer-not-heating": {
+  "slug": "whirlpool-dryer-not-heating",
+  "title": "Whirlpool Dryer Not Heating? Check the Air First",
+  "seo_title": "Whirlpool Dryer Not Heating? Causes and Fixes",
+  "meta_description": "Whirlpool dryer tumbles but no heat? Usually a thermal fuse, element or igniter, and nearly always a blocked vent behind it. What to check and when to call.",
+  "excerpt": "A Whirlpool that tumbles without heating has a dead heating circuit and, nine times out of ten, a blocked vent that killed it. Here is the order to work through.",
+  "image": "photo-appliance-repair-technician-houston-tx-16x9",
+  "date": "2026-12-13 07:00:00",
+  "faqs": [
+   {
+    "q": "What does AF mean on a Whirlpool dryer?",
+    "a": "AF is Whirlpool’s restricted-airflow code: the lint screen or the vent is clogged, crushed, kinked, or has too many turns in it. The dryer keeps running with the code showing and you can clear the display by touching any key — but the restriction is still there, and restricted airflow is what overheats the cabinet and blows thermal fuses. Treat AF as the warning it is."
+   },
+   {
+    "q": "Why does my Whirlpool dryer tumble but not heat?",
+    "a": "The drum motor and the heating circuit are separate, so the dryer can run a full cycle with the heat dead. On electric models the usual causes are a blown thermal fuse, a broken heating element, a failed thermostat or one tripped leg of the 240-volt breaker. On gas models it is the igniter or the gas valve coils. A blocked vent is what causes most of those parts to fail in the first place."
+   },
+   {
+    "q": "My thermal fuse blew again after it was replaced. Why?",
+    "a": "Because whatever overheated the dryer the first time is still there. A thermal fuse is a one-time safety device that opens when the cabinet gets too hot, and the usual cause is a vent that cannot move air. Replacing the fuse without clearing the duct simply blows the next one. The vent run needs clearing out to the exterior hood, not just the first few feet."
+   },
+   {
+    "q": "The dryer gets hot but stops with the clothes still damp. Is that the same problem?",
+    "a": "No, that is the moisture sensor. Automatic cycles end when two metal bars inside the drum report dry fabric, and dryer sheet residue films those bars over so they read dry no matter what is in the drum. Wipe them with a little rubbing alcohol. If it still ends early, the sensor or the control needs checking."
+   },
+   {
+    "q": "Can I fix a gas dryer igniter myself?",
+    "a": "We would not recommend it. Diagnosing it properly means measuring the current the igniter draws while it glows, which is what separates a worn igniter from failed valve coils — both look identical from the outside. The repair also opens a gas joint, which has to be leak-checked afterwards. Call it in rather than guessing at parts."
+   },
+   {
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "The technician diagnoses the appliance at your home and gives you the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
+   }
+  ],
+  "focus_keyword": "whirlpool dryer not heating"
+ },
+ "ge-refrigerator-not-cooling": {
+  "slug": "ge-refrigerator-not-cooling",
+  "title": "GE Refrigerator Not Cooling? Check the Freezer First",
+  "seo_title": "GE Refrigerator Not Cooling? Where To Look First",
+  "meta_description": "GE fridge warm but freezer cold? The cold is not arriving: evaporator fan, frosted coil or stuck damper. Both warm? Start relay or sealed system. What to check.",
+  "excerpt": "A GE makes all its cold in the freezer and blows it upstairs, so whether the freezer is still frozen tells you almost everything about what has gone wrong.",
+  "image": "photo-refrigerator-evaporator-coil-houston-tx-16x9",
+  "date": "2026-12-16 07:00:00",
+  "faqs": [
+   {
+    "q": "Why is my GE freezer cold but the refrigerator warm?",
+    "a": "Because a GE makes all its cold in the freezer and blows it into the fresh-food compartment through a duct. When the freezer is fine and the refrigerator is not, the cold is being made and is not arriving — a failed evaporator fan, an evaporator coil frosted solid, or a damper stuck shut. None of the three involve the compressor, which is the good news in that symptom."
+   },
+   {
+    "q": "What is adaptive defrost and why does frost keep returning?",
+    "a": "GE control boards decide when to heat the evaporator coil based on how the refrigerator has actually been used, rather than on a fixed clock. It is efficient and it makes defrost faults quiet: the heater or thermostat fails, nothing announces it, and frost grows until the air stops. If defrosting the freezer by hand fixes it for a week or two and then it returns, the defrost circuit is the cause."
+   },
+   {
+    "q": "My GE refrigerator clicks every few minutes and is getting warm. What is that?",
+    "a": "Usually the compressor start relay trying to get the compressor running and giving up. The relay is a small, inexpensive part and it fails far more often than the compressor it serves, so a clicking refrigerator is more often a cheap repair than an expensive one. It is diagnosed and replaced on the same visit."
+   },
+   {
+    "q": "How often should I clean the condenser coils on a GE?",
+    "a": "Two or three times a year in Houston, and more if you have pets. The coils sit at the bottom back of most models and a brush attachment on a vacuum does the job. It is the cheapest maintenance there is, and a matted condenser is what makes a compressor run constantly through a Texas summer and eventually fail early."
+   },
+   {
+    "q": "There is water under my crisper drawers. Is that connected?",
+    "a": "Often, yes. A blocked defrost drain means meltwater that should run down to the drain pan freezes in the drain instead, backs up and runs out under the drawers. It travels with defrost faults, so if you have both frost on the freezer wall and water under the drawers, they are usually the same repair."
+   },
+   {
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "The technician diagnoses the appliance at your home and gives you the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
+   }
+  ],
+  "focus_keyword": "ge refrigerator not cooling"
+ },
+ "sub-zero-refrigerator-not-cooling": {
+  "slug": "sub-zero-refrigerator-not-cooling",
+  "title": "Sub-Zero Refrigerator Not Cooling on One Side?",
+  "seo_title": "Sub-Zero Not Cooling on One Side? What It Means",
+  "meta_description": "One Sub-Zero compartment warm and the other cold? Dual refrigeration means two sealed systems, so the fault sits inside one of them. How to narrow it down.",
+  "excerpt": "Built-in Sub-Zero units run two separate sealed systems, so one warm compartment is not a mystery — it tells the technician which half of the refrigerator to open.",
+  "image": "photo-freezer-evaporator-coil-houston-tx-16x9",
+  "date": "2026-12-19 07:00:00",
+  "faqs": [
+   {
+    "q": "Why is one side of my Sub-Zero warm and the other cold?",
+    "a": "Because a built-in 600 or 700 series runs dual refrigeration: two separate sealed systems, two compressors and two evaporators, one per compartment. When one side drifts warm and the other stays perfect, the fault is inside that one system — its evaporator fan, its defrost circuit, its door seal or its own compressor. The other half working normally is exactly what you would expect."
+   },
+   {
+    "q": "Is a warm compartment on a Sub-Zero an emergency?",
+    "a": "It is worth acting on quickly rather than living with, but it is not usually a disaster. Most of these calls turn out to be an evaporator fan or a defrost component rather than a compressor. The reason to move fast is that a system running non-stop against a frosted coil wears the parts that are still healthy."
+   },
+   {
+    "q": "How often should a Sub-Zero condenser be cleaned?",
+    "a": "Sub-Zero asks for the condenser behind the upper grille to be cleaned every few months. In Houston, with the dust and the pets, more often is better. A matted condenser raises pressures in both sealed systems at once and is the most common cause we find in a Sub-Zero that runs constantly through the summer."
+   },
+   {
+    "q": "My Sub-Zero panel is showing a service light. What should I do?",
+    "a": "Write down exactly what it says and tell us when you book. The panel reports that a circuit has complained — a sensor, a fan, a defrost component, or something simply out of range since the door was left open. We read it and then verify it with a measurement before anything is replaced, because the message names the symptom rather than the cause."
+   },
+   {
+    "q": "Does the unit have to come out of the cabinetry to be repaired?",
+    "a": "Almost never. Sub-Zero built-ins are designed to be serviced in place, with the condenser and most service points reached from the front through the upper grille. A unit only comes out when the repair genuinely requires it, and it goes back aligned with the doors and panels it came with."
+   },
+   {
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "The technician diagnoses the appliance at your home and gives you the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
+   }
+  ],
+  "focus_keyword": "sub zero refrigerator not cooling"
+ },
+ "samsung-washer-not-spinning": {
+  "slug": "samsung-washer-not-spinning",
+  "title": "Samsung Washer Not Spinning? Here Is Why",
+  "seo_title": "Samsung Washer Not Spinning? Causes and Checks",
+  "meta_description": "Samsung washer leaving laundry soaking wet? Usually an unbalanced load, a machine that is not level, or a drum that never drained. What to check first.",
+  "excerpt": "Most Samsung washers that will not spin have refused on purpose — unbalanced load, water left in the drum, or a door lock that never confirmed. Here is how to tell.",
+  "image": "photo-appliance-repair-technician-houston-tx-16x9",
+  "date": "2026-12-21 07:00:00",
+  "faqs": [
+   {
+    "q": "Why does my Samsung washer leave the clothes soaking wet?",
+    "a": "Almost always because it refused to spin rather than because it could not. The usual reasons are a load the machine cannot balance, water left in the drum because the drain step did not complete, or a door lock that never confirmed. Redistribute the load by hand, run a spin-only cycle, and if that works nothing is broken."
+   },
+   {
+    "q": "Does an unbalanced load really stop the spin completely?",
+    "a": "Yes. High-speed spin on an unevenly loaded drum would walk the machine across the room, so the control refuses. Samsung washers try to redistribute the load themselves several times first, which is why a cycle can run far longer than the display promised and then end with everything wet. One heavy item on its own is the hardest thing to balance."
+   },
+   {
+    "q": "How do I know if the problem is draining rather than spinning?",
+    "a": "Open the door and look. A washer will not spin water — it drains first, and if the drain step does not complete the spin never starts. If there is water standing in the drum, clean the drain pump filter behind the panel at the bottom front and straighten the drain hose behind the machine before suspecting anything else."
+   },
+   {
+    "q": "My washer bangs loudly when the spin starts. Should I keep using it?",
+    "a": "No. Banging against the cabinet as the spin builds usually means worn suspension rods or shock absorbers, and a drum swinging that far damages the parts around it. A deep rumble that grows with the spin speed is the tub bearing, which is a serious repair that gets much worse if the machine keeps running."
+   },
+   {
+    "q": "Can an unlevel floor cause this?",
+    "a": "It is one of the most common causes we find. A washer that rocks cannot balance any load, however well it is distributed. Push each corner in turn, adjust the feet until nothing moves, and tighten the lock nuts up against the cabinet. Floors in Houston shift, so it is worth rechecking twice a year."
+   },
+   {
+    "q": "Do you charge for the diagnostic visit?",
+    "a": "The technician diagnoses the appliance at your home and gives you the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
+   }
+  ],
+  "focus_keyword": "samsung washer not spinning"
  }
 }

@@ -1,0 +1,47 @@
+{
+ "title": "Whirlpool Dryer Repair",
+ "brand": "whirlpool",
+ "service": "dryer-repair",
+ "icon": "dryer",
+ "short_name": "Whirlpool dryer",
+ "meta_title": "Whirlpool Dryer Repair in Houston, TX",
+ "meta_description": "Same-day Whirlpool dryer repair in Houston, TX: no heat, AF airflow and PF codes, broken belts, noisy drums and cycles that end early. Upfront pricing.",
+ "focus_keyword": "whirlpool dryer repair houston",
+ "h1": "Whirlpool Dryer Repair in Houston, TX",
+ "subtitle": "We repair gas and electric Whirlpool dryers across Houston and the nearby suburbs, usually the same day: drums that tumble without heating, AF airflow warnings, PF codes, broken belts, noisy rollers and cycles that stop with the laundry still damp. Call 832-514-1594 or book online, and you get the price of the repair before any work starts.",
+ "excerpt": "Same-day Whirlpool dryer repair in Houston for gas and electric models: heating elements, igniters, thermal fuses, moisture sensors, belts, rollers and airflow.",
+ "form_value": "Dryer",
+ "featured": "photo-appliance-repair-technician-houston-tx-16x9",
+ "social_jpg": "og-appliance-repair-technician-houston-tx",
+ "photo_note": "No real dryer photo yet (requested from the client). The technician shot stands in for social cards only; replace featured + social_jpg when a dryer photo arrives.",
+ "faqs": [
+  {
+   "q": "What does AF mean on my Whirlpool dryer?",
+   "a": "AF is Whirlpool’s restricted-airflow code: the lint screen or the vent is clogged, crushed, kinked, or has too many turns in it. The dryer keeps running with the code showing, and you can clear the display by touching any key — but the restriction is still there. Clean the lint screen, straighten the duct behind the machine and check that the exterior hood flap opens, because a blocked vent is how dryer fires start."
+  },
+  {
+   "q": "My Whirlpool dryer shows PF. Is something broken?",
+   "a": "PF means the cycle was interrupted by a power failure. Hold START to restart the cycle, or press POWER to clear the display. Whirlpool also notes that the control can show PF after power-line noise it reads as an incorrect voltage, or if keys are pressed during the ten-second delay while the dryer powers up. A PF that keeps appearing without any power cut is worth telling us about."
+  },
+  {
+   "q": "Why does my Whirlpool dryer stop while the clothes are still damp?",
+   "a": "Automatic cycles end when the moisture sensor bars inside the drum report dry fabric. Dryer sheet residue films those bars over, so they read dry no matter what is in the drum, and the cycle ends early every time. Wipe the two metal strips just inside the door opening with a little rubbing alcohol. If it still stops early, the sensor or the control is the next thing to check."
+  },
+  {
+   "q": "The motor runs but the drum will not turn. What is that?",
+   "a": "Almost always a broken drum belt. On a Whirlpool a single long belt wraps the drum and the idler pulley, and when it snaps the motor still hums while the drum sits still. You can confirm it in seconds: open the door and turn the drum by hand. If it spins freely with no resistance at all, the belt has gone."
+  },
+  {
+   "q": "Do you repair both gas and electric Whirlpool dryers?",
+   "a": "Yes. Electric models heat with a resistance element on a 240-volt circuit; gas models heat with an igniter and valve coils. Both are routine repairs, and gas work finishes with a leak check at every joint that was opened. Tell us which you have when you book."
+  },
+  {
+   "q": "Do you charge for the diagnostic visit?",
+   "a": "The technician diagnoses the appliance at your home and gives you the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
+  },
+  {
+   "q": "How soon can you come out?",
+   "a": "Same-day service is our standard across Houston and the nearby cities. Call 832-514-1594 or book online, tell us whether the dryer is gas or electric and what the display is showing, and we schedule a technician for the same day."
+  }
+ ]
+}

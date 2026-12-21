@@ -1,0 +1,46 @@
+{
+ "title": "GE Refrigerator Repair",
+ "brand": "ge",
+ "service": "refrigerator-repair",
+ "icon": "refrigerator",
+ "short_name": "GE refrigerator",
+ "meta_title": "GE Refrigerator Repair in Houston, TX",
+ "meta_description": "Same-day GE refrigerator repair in Houston, TX: warm fresh-food side, frost build-up, blocked defrost drains, ice makers and dispensers. Upfront pricing.",
+ "focus_keyword": "ge refrigerator repair houston",
+ "h1": "GE Refrigerator Repair in Houston, TX",
+ "subtitle": "We repair GE, GE Profile, GE Café and Monogram refrigerators across Houston and the nearby suburbs, usually the same day: a fresh-food side that is warm while the freezer stays cold, frost that keeps coming back, water under the crisper drawers, a stopped ice maker or a dispenser giving nothing. Call 832-514-1594 or book online, and you get the price of the repair before any work starts.",
+ "excerpt": "Same-day GE refrigerator repair in Houston for GE, Profile, Café and Monogram: evaporator fans, adaptive defrost faults, defrost drains, ice makers and dispensers.",
+ "form_value": "Refrigerator",
+ "featured": "photo-refrigerator-evaporator-coil-houston-tx-16x9",
+ "social_jpg": "og-refrigerator-repair-houston-tx",
+ "faqs": [
+  {
+   "q": "My GE freezer is cold but the refrigerator is warm. What is wrong?",
+   "a": "On most GE refrigerators all the cold is made in the freezer and blown into the fresh-food compartment by a fan. When the freezer is fine and the refrigerator is not, the cold is not arriving: usually a failed evaporator fan, a damper stuck shut, or an evaporator coil frosted solid so no air can pass. It is rarely a refrigerant problem, which is good news."
+  },
+  {
+   "q": "Why does frost keep coming back in my GE freezer?",
+   "a": "GE uses adaptive defrost: the control board decides when to heat the evaporator coil based on how the refrigerator has been used. When the defrost heater, the defrost thermostat or the board fails, nothing warns you — frost just grows a little more each day until airflow stops. If defrosting the freezer by hand fixes it for a week or two and then it returns, the defrost circuit is the cause."
+  },
+  {
+   "q": "There is water under my crisper drawers. Is that serious?",
+   "a": "It is worth dealing with quickly, but it is usually a cheap repair. The defrost drain under the evaporator blocks with debris, so meltwater backs up and runs out under the drawers instead of down to the drain pan. Clearing the drain is routine work. Left alone, that water finds the flooring."
+  },
+  {
+   "q": "The ice maker has stopped. Does the whole module need replacing?",
+   "a": "Usually not. Start with the water filter, which restricts flow long before the water tastes different, then the water inlet valve and the fill tube, which can freeze solid. The module itself is the last suspect rather than the first, and the technician checks the water supply before quoting any part."
+  },
+  {
+   "q": "Do you work on GE Profile, Café and Monogram as well as standard GE?",
+   "a": "Yes. They share the same cooling architecture and most of the same service parts, with Monogram built in like other premium units. Tell us which line and the model number if you have it, and the technician brings the right parts."
+  },
+  {
+   "q": "Do you charge for the diagnostic visit?",
+   "a": "The technician diagnoses the appliance at your home and gives you the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
+  },
+  {
+   "q": "How soon can you come out?",
+   "a": "Same-day service is our standard across Houston and the nearby cities. Call 832-514-1594 or book online, tell us which compartment is failing and roughly how long it has been happening, and we schedule a technician for the same day."
+  }
+ ]
+}

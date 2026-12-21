@@ -1,0 +1,46 @@
+{
+ "title": "Sub-Zero Refrigerator Repair",
+ "brand": "sub-zero",
+ "service": "refrigerator-repair",
+ "icon": "refrigerator",
+ "short_name": "Sub-Zero refrigerator",
+ "meta_title": "Sub-Zero Refrigerator Repair in Houston, TX",
+ "meta_description": "Same-day Sub-Zero refrigerator repair in Houston, TX. Built-in 600 and 700 series, dual refrigeration, ice makers and sealed systems. Upfront pricing.",
+ "focus_keyword": "sub zero refrigerator repair houston",
+ "h1": "Sub-Zero Refrigerator Repair in Houston, TX",
+ "subtitle": "We repair built-in Sub-Zero refrigerators across Houston and the nearby suburbs, usually the same day: one compartment warm while the other stays cold, frost on the evaporator, a service light that will not clear, a stopped ice maker or water under the cabinet. Call 832-514-1594 or book online, and you get the price of the repair before any work starts.",
+ "excerpt": "Same-day Sub-Zero refrigerator repair in Houston for built-in 600 and 700 series units: dual refrigeration diagnosis, defrost and ice maker faults, door seals and sealed systems.",
+ "form_value": "Refrigerator",
+ "featured": "photo-refrigerator-compressor-houston-tx-16x9",
+ "social_jpg": "og-refrigerator-compressor-houston-tx",
+ "faqs": [
+  {
+   "q": "Do you repair built-in Sub-Zero refrigerators in the kitchen, or does the unit have to come out?",
+   "a": "Almost all Sub-Zero work is done in place. These units are built into the cabinetry, and the condenser and most service points are reached from the front through the upper grille. A unit only comes out when the repair genuinely requires it, and it goes back aligned with the doors and panels it came with."
+  },
+  {
+   "q": "My Sub-Zero freezer is cold but the refrigerator side is warm. What does that mean?",
+   "a": "On a 600 or 700 series it usually means the fresh-food sealed system is the one in trouble, because the two compartments cool independently. The common causes are a failed evaporator fan, a defrost fault packing the coil with frost, or a problem in that system itself. The freezer carrying on normally is exactly what you would expect, and it is useful information for the technician."
+  },
+  {
+   "q": "How often should the condenser be cleaned?",
+   "a": "Sub-Zero asks for the condenser to be cleaned every few months. In Houston, with the dust and the pets, we suggest looking at it more often than that. A condenser matted with lint raises temperatures throughout the cabinet and is the most common cause we find in a Sub-Zero that runs constantly."
+  },
+  {
+   "q": "There is a service light on the panel. Is the refrigerator about to fail?",
+   "a": "Not necessarily. The panel reports that a circuit has complained, which may be a sensor, a fan, a defrost component or something that has simply been out of range since the door was left open. We read what the panel is saying and then verify it with a measurement before anything is replaced, because the message names the symptom rather than the cause."
+  },
+  {
+   "q": "Can you repair the sealed system, or only the parts around it?",
+   "a": "Sealed-system work is repairable, and it is also the one area that cannot be touched at home: the refrigerant circuit needs recovery equipment and a certified technician. We diagnose whether the problem is actually in the sealed system first, because a warm compartment is far more often a fan, a defrost component or a blocked condenser than a refrigerant fault."
+  },
+  {
+   "q": "Do you charge for the diagnostic visit?",
+   "a": "The technician diagnoses the appliance at your home and gives you the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
+  },
+  {
+   "q": "Can you come the same day for a Sub-Zero?",
+   "a": "Yes. Same-day service is our standard across Houston and the nearby cities. Tell us which compartment is failing, what the panel is showing and the model if you have it, and the technician arrives with the parts those symptoms usually need."
+  }
+ ]
+}

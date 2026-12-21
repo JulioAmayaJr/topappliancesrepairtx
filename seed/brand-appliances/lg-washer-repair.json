@@ -1,0 +1,47 @@
+{
+ "title": "LG Washer Repair",
+ "brand": "lg",
+ "service": "washer-repair",
+ "icon": "washer",
+ "short_name": "LG washer",
+ "meta_title": "LG Washer Repair in Houston, TX | Top Appliances Repair",
+ "meta_description": "Same-day LG washer repair in Houston, TX: OE drain errors, UE unbalanced loads, IE fill faults, LE motor codes and door locks. Upfront pricing before work.",
+ "focus_keyword": "lg washer repair houston",
+ "h1": "LG Washer Repair in Houston, TX",
+ "subtitle": "We repair LG front-load, top-load and stacked washers across Houston and the nearby suburbs, usually the same day: OE drain errors, UE loads that will not spin out, IE fill faults, LE motor codes, doors that will not lock and spin cycles that rumble. Call 832-514-1594 or book online, and you get the price of the repair before any work starts.",
+ "excerpt": "Same-day LG washer repair in Houston for front-load, top-load and stacked models: drain pumps, inlet valves, door locks, direct-drive motors and tub bearings.",
+ "form_value": "Washer",
+ "featured": "photo-appliance-repair-technician-houston-tx-16x9",
+ "social_jpg": "og-appliance-repair-technician-houston-tx",
+ "photo_note": "No real washer photo yet (requested from the client). The technician shot stands in for social cards only; replace featured + social_jpg when a washer photo arrives.",
+ "faqs": [
+  {
+   "q": "What does OE mean on my LG washer?",
+   "a": "OE is LG’s drain error: the washer could not empty the drum in the time the control allows. The usual causes are a clogged drain pump filter, a kinked or blocked drain hose, or a failed drain pump. Clean the filter behind the panel at the bottom front first, with a tray and a towel ready, and straighten the hose behind the machine. If OE comes back, the pump itself is the next suspect."
+  },
+  {
+   "q": "Why does my LG washer keep showing UE and stopping mid-spin?",
+   "a": "UE means the load is out of balance. The washer will try to redistribute it on its own before it gives up. One heavy item on its own, a load too small to balance, or a machine that is not level will all trigger it. If UE appears on every load regardless of what is in the drum, the suspension rods or the tub bearing are the likely cause and it needs a technician."
+  },
+  {
+   "q": "My LG washer shows LE. Is the motor finished?",
+   "a": "Usually not. LE reports that the motor cannot turn, which is most often an overloaded drum or something jammed between the drum and the tub rather than a dead motor. LG suggests letting the machine rest for about half an hour and trying again with a smaller load. If LE returns on an empty drum, the rotor, the stator or the hall sensor needs looking at."
+  },
+  {
+   "q": "The door will not unlock and the drum is full of water. What do I do?",
+   "a": "Do not force the door. Drain the machine through the small hose next to the pump filter at the bottom front, into a shallow tray, and the lock will usually release once the water is out and the pressure sensor reads empty. Forcing a locked door breaks the latch and puts the water on your floor."
+  },
+  {
+   "q": "Do you repair both front-load and top-load LG washers?",
+   "a": "Yes, and WashTower and stacked units as well. They share the same drain pump arrangement, the same inlet valves and the same family of codes, so one technician handles either. Tell us which type you have and the code on the display when you book."
+  },
+  {
+   "q": "Do you charge for the diagnostic visit?",
+   "a": "The technician diagnoses the appliance at your home and gives you the price of the repair before any work starts. If you decide not to go ahead with the repair, a $65 service call fee applies for the visit."
+  },
+  {
+   "q": "How soon can you come out?",
+   "a": "Same-day service is our standard across Houston and the nearby cities. Call 832-514-1594 or book online, tell us the model if you have it and the exact code on the display, and we schedule a technician for the same day."
+  }
+ ]
+}

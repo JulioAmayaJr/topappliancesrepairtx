@@ -22,20 +22,27 @@ $new_posts  = json_decode( file_get_contents( '/project/seed/posts-new.json' ), 
 
 // Each service/brand page links to the article written for it, so the link runs both ways.
 $related_reading = array(
-	'service:dryer-repair'             => array( array( 'dryer-not-heating', 'Dryer not heating? Causes and fixes' ) ),
-	'service:dishwasher-repair'        => array( array( 'dishwasher-not-draining', 'Dishwasher not draining: causes and fixes' ) ),
+	'service:dryer-repair'             => array( array( 'dryer-not-heating', 'Dryer not heating? Causes and fixes' ), array( 'whirlpool-dryer-not-heating', 'Whirlpool dryer not heating? Causes and fixes' ) ),
+	'service:dishwasher-repair'        => array( array( 'dishwasher-not-draining', 'Dishwasher not draining: causes and fixes' ), array( 'whirlpool-dishwasher-not-draining', 'Whirlpool dishwasher not draining? What to check' ) ),
 	'service:ice-maker-repair'         => array( array( 'ice-maker-not-making-ice', 'Ice maker not making ice? Here is why' ), array( 'samsung-ice-maker-freezing-up', 'Samsung ice maker freezing up?' ) ),
-	'service:stove-oven-repair'        => array( array( 'oven-not-heating', 'Oven not heating? Gas and electric causes' ) ),
+	'service:stove-oven-repair'        => array( array( 'oven-not-heating', 'Oven not heating? Gas and electric causes' ), array( 'ge-oven-not-heating', 'GE oven not heating? Where to look' ) ),
 	'service:freezer-repair'           => array( array( 'freezer-not-freezing', 'Freezer not freezing? What to check' ) ),
 	'service:garbage-disposal-repair'  => array( array( 'garbage-disposal-humming', 'Garbage disposal humming but not working?' ) ),
 	'service:cooktop-repair'           => array( array( 'oven-not-heating', 'Oven not heating? Gas and electric causes' ), array( 'what-are-the-different-types-of-stoves', 'What are the different types of stoves?' ) ),
 	'service:dryer-vent-cleaning'      => array( array( 'dryer-not-heating', 'Dryer not heating? Causes and fixes' ) ),
-	'service:refrigerator-repair'      => array( array( 'refrigerator-not-cooling-what-might-be-wrong', 'Refrigerator not cooling: what might be wrong' ), array( 'freezer-not-freezing', 'Freezer not freezing? What to check' ) ),
-	'service:washer-repair'            => array( array( 'what-to-do-if-your-washing-machine-is-not-draining', 'Washing machine not draining? What to do' ) ),
-	'brand:samsung'                    => array( array( 'samsung-ice-maker-freezing-up', 'Samsung ice maker freezing up? Why it keeps happening' ) ),
+	'service:refrigerator-repair'      => array( array( 'refrigerator-not-cooling-what-might-be-wrong', 'Refrigerator not cooling: what might be wrong' ), array( 'freezer-not-freezing', 'Freezer not freezing? What to check' ), array( 'ge-refrigerator-not-cooling', 'GE refrigerator not cooling? Where to look first' ), array( 'lg-refrigerator-not-cooling', 'LG refrigerator not cooling? Causes and checks' ) ),
+	'service:washer-repair'            => array( array( 'what-to-do-if-your-washing-machine-is-not-draining', 'Washing machine not draining? What to do' ), array( 'samsung-washer-not-spinning', 'Samsung washer not spinning? Causes and checks' ), array( 'lg-washer-oe-error-code', 'LG washer OE error code: what it means' ) ),
+	'brand:samsung'                    => array( array( 'samsung-ice-maker-freezing-up', 'Samsung ice maker freezing up? Why it keeps happening' ), array( 'samsung-washer-not-spinning', 'Samsung washer not spinning? Causes and checks' ) ),
 	'brand:bosch'                      => array( array( 'bosch-dishwasher-not-drying', 'Bosch dishwasher not drying? How condensation drying works' ) ),
-	'brand:ge'                         => array( array( 'ice-maker-not-making-ice', 'Ice maker not making ice? Here is why' ) ),
-	'brand:whirlpool'                  => array( array( 'dryer-not-heating', 'Dryer not heating? Causes and fixes' ) ),
+	'brand:ge'                         => array( array( 'ice-maker-not-making-ice', 'Ice maker not making ice? Here is why' ), array( 'ge-oven-not-heating', 'GE oven not heating? Where to look' ), array( 'ge-refrigerator-not-cooling', 'GE refrigerator not cooling? Where to look first' ) ),
+	'brand:whirlpool'                  => array( array( 'whirlpool-dryer-not-heating', 'Whirlpool dryer not heating? Causes and fixes' ), array( 'whirlpool-dishwasher-not-draining', 'Whirlpool dishwasher not draining? What to check' ) ),
+	'brand:lg'                         => array( array( 'lg-refrigerator-not-cooling', 'LG refrigerator not cooling? Causes and checks' ), array( 'lg-washer-oe-error-code', 'LG washer OE error code: what it means' ) ),
+	'brand:sub-zero'                   => array( array( 'sub-zero-refrigerator-not-cooling', 'Sub-Zero not cooling on one side? What it means' ) ),
+	// Brand x appliance pages: the article written for that exact pairing.
+	'brand_appliance:sub-zero-refrigerator-repair' => array( array( 'sub-zero-refrigerator-not-cooling', 'Sub-Zero not cooling on one side? What it means' ) ),
+	'brand_appliance:lg-washer-repair'             => array( array( 'lg-washer-oe-error-code', 'LG washer OE error code: what it means' ), array( 'what-to-do-if-your-washing-machine-is-not-draining', 'Washing machine not draining? What to do' ) ),
+	'brand_appliance:whirlpool-dryer-repair'       => array( array( 'whirlpool-dryer-not-heating', 'Whirlpool dryer not heating? Causes and fixes' ), array( 'dryer-not-heating', 'Dryer not heating? Causes and fixes' ) ),
+	'brand_appliance:ge-refrigerator-repair'       => array( array( 'ge-refrigerator-not-cooling', 'GE refrigerator not cooling? Where to look first' ), array( 'refrigerator-not-cooling-what-might-be-wrong', 'Refrigerator not cooling: what might be wrong' ) ),
 );
 $area_data  = json_decode( file_get_contents( '/project/seed/areas.json' ), true );
 
@@ -214,6 +221,18 @@ foreach ( $content['services'] as $i => $s ) {
 	}
 }
 
+/*
+ * Brands that have their own /brands/{brand}/{appliance}/ pages, read from the seed files so the
+ * brand page always links to whatever exists: [ brand slug => [ service slug, ... ] ].
+ */
+$brand_deep_pages = array();
+foreach ( glob( '/project/seed/brand-appliances/*.json' ) ?: array() as $j ) {
+	$bd = json_decode( file_get_contents( $j ), true );
+	if ( ! empty( $bd['brand'] ) && ! empty( $bd['service'] ) ) {
+		$brand_deep_pages[ $bd['brand'] ][] = $bd['service'];
+	}
+}
+
 /* -------------------------------------------------------------------- Brands */
 // Brand logos stay WebP (no AVIF conversion), 200x80 uniform canvases from scripts/brand-logos.py.
 $logo_files = array( 'Sub-Zero' => 'sub-zero', 'Whirlpool' => 'whirlpool', 'GE' => 'ge', 'Samsung' => 'samsung', 'LG' => 'lg', 'Bosch' => 'bosch', 'Thermador' => 'thermador', 'KitchenAid' => 'kitchenaid', 'Jenn-Air' => 'jenn-air', 'Maytag' => 'maytag', 'Kenmore' => 'kenmore', 'Viking' => 'viking', 'Amana' => 'amana', 'Admiral' => 'admiral', 'Thor' => 'thor' );
@@ -236,7 +255,7 @@ foreach ( $content['brands'] as $i => $b ) {
 		$meta['top_faqs']              = $d['faqs'];
 		$meta['rank_math_description'] = $d['meta_description'];
 		$meta['rank_math_focus_keyword'] = strtolower( $b['title'] ) . ' appliance repair houston';
-		$content_html                  = top_build_brand_content( $d, $service_names ) . top_related_block( $related_reading, 'brand:' . $slug );
+		$content_html                  = top_build_brand_content( $d, $service_names, $brand_deep_pages[ $slug ] ?? array() ) . top_related_block( $related_reading, 'brand:' . $slug );
 		$excerpt                       = $d['meta_description'];
 	} else {
 		$content_html = $p( sprintf( 'Top Appliances Repair repairs %s appliances across Houston with same-day service, upfront pricing and a warranty on parts and labor.', $b['title'] ) ) . "\n\n" . $todo;
@@ -253,6 +272,50 @@ foreach ( $content['brands'] as $i => $b ) {
 		),
 		$meta
 	);
+}
+
+/* ----------------------------------------------- Brand x appliance landing pages */
+// /brands/{brand}/{appliance}/ — seed/brand-appliances/<brand>-<appliance>.html (body)
+// + <brand>-<appliance>.json (SEO, H1, FAQs). The slug is what the rewrite rule looks up.
+$ba_dir = '/project/seed/brand-appliances';
+foreach ( glob( $ba_dir . '/*.json' ) ?: array() as $j ) {
+	$ba_slug   = basename( $j, '.json' );
+	$html_file = $ba_dir . '/' . $ba_slug . '.html';
+	if ( ! file_exists( $html_file ) ) {
+		continue;
+	}
+	$d  = json_decode( file_get_contents( $j ), true );
+	$id = top_upsert(
+		array(
+			'post_type'    => 'brand_appliance',
+			'post_name'    => $ba_slug,
+			'post_title'   => $d['title'],
+			'post_excerpt' => $d['excerpt'],
+			'post_content' => file_get_contents( $html_file ) . top_related_block( $related_reading, 'brand_appliance:' . $ba_slug ),
+		),
+		array(
+			'top_brand'               => $d['brand'],
+			'top_service'             => $d['service'],
+			'top_icon'                => $d['icon'] ?? 'tools',
+			'top_short_name'          => $d['short_name'],
+			'top_h1'                  => $d['h1'],
+			'top_subtitle'            => $d['subtitle'],
+			'top_form_value'          => $d['form_value'],
+			'top_faqs'                => $d['faqs'] ?? array(),
+			'rank_math_title'         => $d['meta_title'],
+			'rank_math_description'   => $d['meta_description'],
+			'rank_math_focus_keyword' => $d['focus_keyword'],
+		)
+	);
+	if ( ! $id ) {
+		continue;
+	}
+	if ( ! empty( $d['featured'] ) && ( $tid = top_seed_attachment( $d['featured'] ) ) ) {
+		set_post_thumbnail( $id, $tid );
+	}
+	if ( ! empty( $d['social_jpg'] ) ) {
+		top_set_social_image( $id, $d['social_jpg'] );
+	}
 }
 
 /* ------------------------------------------------------------- Service areas */

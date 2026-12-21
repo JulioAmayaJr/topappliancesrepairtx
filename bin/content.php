@@ -35,6 +35,16 @@ function top_b_link_list( array $links, string $class = 'ta-links ta-links--chip
 	return '<!-- wp:list {"className":"' . $class . '"} -->' . "\n" . '<ul class="wp-block-list ' . esc_attr( $class ) . '">' . rtrim( $items ) . '</ul>' . "\n" . '<!-- /wp:list -->';
 }
 
+/** "A", "A and B", "A, B and C" — for sentences built from a variable list of links. */
+function top_b_list_phrase( array $parts ): string {
+	$parts = array_values( array_filter( $parts ) );
+	if ( count( $parts ) < 2 ) {
+		return (string) ( $parts[0] ?? '' );
+	}
+	$last = array_pop( $parts );
+	return implode( ', ', $parts ) . ' and ' . $last;
+}
+
 /** Section wrapper. */
 function top_b_section( string $inner, string $anchor, string $class ): string {
 	return '<!-- wp:group {"anchor":"' . $anchor . '","tagName":"section","className":"ta-section ' . $class . '","layout":{"type":"default"}} -->' . "\n"
@@ -71,19 +81,40 @@ function top_b_faqs( string $heading, string $lede ): string {
 
 /* ------------------------------------------------------------------- Brands */
 
-function top_build_brand_content( array $d, array $services ): string {
+/**
+ * $dedicated: service slugs that have their own /brands/{brand}/{service}/ page. Those entries
+ * link to the dedicated page instead of the generic service page, so the links run both ways.
+ */
+function top_build_brand_content( array $d, array $services, array $dedicated = array() ): string {
 	$title = $d['title'];
+	$brand = sanitize_title( $title );
 
 	// 1. Direct answer + what we repair for this brand + brand-specific notes.
 	$article  = top_b_paragraph( top_b_text( $d['lede'] ), 'ta-lede' ) . "\n\n";
 	$article .= top_b_heading( sprintf( '%s appliances we repair', $title ) ) . "\n\n";
 	$links    = array();
+	$deep     = array();
 	foreach ( $d['appliances'] as $slug ) {
-		if ( isset( $services[ $slug ] ) ) {
-			$links[] = array( '/services/' . $slug . '/', $services[ $slug ] );
+		if ( ! isset( $services[ $slug ] ) ) {
+			continue;
 		}
+		if ( in_array( $slug, $dedicated, true ) ) {
+			$links[] = array( '/brands/' . $brand . '/' . $slug . '/', $title . ' ' . $services[ $slug ] );
+			$deep[]  = sprintf( '<a href="/brands/%s/%s/">%s %s</a>', $brand, $slug, $title, strtolower( $services[ $slug ] ) );
+			continue;
+		}
+		$links[] = array( '/services/' . $slug . '/', $services[ $slug ] );
 	}
 	$article .= top_b_link_list( $links ) . "\n\n";
+	if ( $deep ) {
+		$article .= top_b_paragraph(
+			sprintf(
+				'%s %s its own page, with the faults specific to these models, what you can safely check first and the questions we are asked most.',
+				top_b_list_phrase( $deep ),
+				count( $deep ) > 1 ? 'each have' : 'has'
+			)
+		) . "\n\n";
+	}
 	foreach ( $d['notes'] as $n ) {
 		$article .= top_b_heading( $n['h'] ) . "\n\n" . top_b_paragraph( top_b_text( $n['p'] ) ) . "\n\n";
 	}

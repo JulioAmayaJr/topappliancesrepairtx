@@ -4,7 +4,7 @@
 	"name": "top/service-section",
 	"title": "Service section",
 	"category": "top-appliance",
-	"description": "Service-specific section: brands, service areas, FAQ, other services or cost table (cost table renders only when the service has approved prices).",
+	"description": "Service-specific section: brands, service areas, FAQ, other services, cost table (renders only when the service has approved prices) or the rest of a brand\u0027s appliance pages.",
 	"textdomain": "top-appliance-core",
 	"attributes": {
 		"section": {
@@ -14,7 +14,8 @@
 				"areas",
 				"faq",
 				"related",
-				"costs"
+				"costs",
+				"brand-appliances"
 			],
 			"default": "brands"
 		}

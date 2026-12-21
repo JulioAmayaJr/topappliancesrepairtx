@@ -214,6 +214,13 @@ function top_breadcrumb_trail(): array {
 		$pt   = get_post_type_object( $post->post_type );
 		if ( 'post' === $post->post_type && get_option( 'page_for_posts' ) ) {
 			$trail[] = array( top_plain_title( get_option( 'page_for_posts' ) ), get_permalink( get_option( 'page_for_posts' ) ) );
+		} elseif ( 'brand_appliance' === $post->post_type ) {
+			// Sits under its brand: Home / Brands / {Brand} / {this page}.
+			$trail[] = array( 'Brands', get_post_type_archive_link( 'brand' ) );
+			$parent  = get_page_by_path( (string) get_post_meta( $post->ID, 'top_brand', true ), OBJECT, 'brand' );
+			if ( $parent ) {
+				$trail[] = array( top_plain_title( $parent ), get_permalink( $parent ) );
+			}
 		} elseif ( $pt && $pt->has_archive ) {
 			$trail[] = array( $pt->labels->name, get_post_type_archive_link( $post->post_type ) );
 			if ( 'error_code' === $post->post_type ) {
@@ -263,9 +270,9 @@ function top_schema_breadcrumbs(): array {
  * FAQPage from the visible FAQ: every core/details block inside a block with class "ta-faq".
  * Theme patterns referenced via core/pattern are resolved, so schema always matches the page.
  */
-/** Service node on single service pages (provider = the business from Business Info). */
+/** Service node on single service and brand x appliance pages (provider = the business from Business Info). */
 function top_schema_service(): array {
-	if ( ! is_singular( 'service' ) ) {
+	if ( ! is_singular( array( 'service', 'brand_appliance' ) ) ) {
 		return array();
 	}
 	$post  = get_queried_object();

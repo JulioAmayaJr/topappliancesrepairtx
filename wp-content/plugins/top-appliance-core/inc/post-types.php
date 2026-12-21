@@ -8,6 +8,7 @@
  *   /service-areas/                  area archive        /service-areas/katy/
  *   /error-codes/                    error code archive  /error-codes/washer/            (appliance term)
  *                                                        /error-codes/washer/samsung-4c/ (single)
+ *   brand x appliance (no archive)                       /brands/lg/washer-repair/
  */
 
 defined( 'ABSPATH' ) || exit;
@@ -49,6 +50,23 @@ function top_register_post_types(): void {
 			'menu_icon'   => 'dashicons-location-alt',
 			'has_archive' => 'service-areas',
 			'rewrite'     => array( 'slug' => 'service-areas', 'with_front' => false ),
+		)
+	);
+
+	/*
+	 * Brand x appliance landing pages: /brands/{brand}/{appliance}/.
+	 * No archive of its own (the brand page is the hub) and no permastruct placeholder:
+	 * the permalink is built from the top_brand / top_service meta by the filter below.
+	 */
+	register_post_type(
+		'brand_appliance',
+		$common + array(
+			'labels'             => top_cpt_labels( 'Brand Page', 'Brand Pages' ),
+			'menu_icon'          => 'dashicons-screenoptions',
+			'has_archive'        => false,
+			'publicly_queryable' => true,
+			'query_var'          => 'brand_appliance',
+			'rewrite'            => false,
 		)
 	);
 
@@ -117,6 +135,16 @@ function top_meta_schema(): array {
 			'top_brands'     => array( 'array', 'Brand slugs relevant to this appliance.', array() ),
 			'top_costs'      => array( 'array', 'Cost table rows [{repair, range, note}]. Leave empty until prices are approved.', array() ),
 		),
+		'brand_appliance' => array(
+			'top_brand'      => array( 'string', 'Brand post slug, e.g. "lg". Builds the permalink.', '' ),
+			'top_service'    => array( 'string', 'Service post slug, e.g. "washer-repair". Builds the permalink.', '' ),
+			'top_icon'       => array( 'string', 'Icon slug from the theme icon set.', 'tools' ),
+			'top_short_name' => array( 'string', 'Short label, e.g. "LG washer". Used in section headings.', '' ),
+			'top_h1'         => array( 'string', 'H1 of the page.', '' ),
+			'top_subtitle'   => array( 'string', 'Hero subtitle (the direct-answer paragraph).', '' ),
+			'top_form_value' => array( 'string', 'Appliance option preselected in the booking form.', '' ),
+			'top_faqs'       => array( 'array', 'FAQs: [{q, a}]. Rendered as the accordion and as FAQPage schema.', array() ),
+		),
 		'brand'        => array(
 			'top_featured'  => array( 'boolean', 'Show on the Home brand wall.', true ),
 			'top_premium'   => array( 'boolean', 'Premium / built-in brand (e.g. Sub-Zero).', false ),
@@ -180,10 +208,24 @@ add_filter( 'post_type_link', function ( string $link, WP_Post $post ) {
 add_action( 'init', function () {
 	// Single error code wins over the term archive when two segments are present.
 	add_rewrite_rule( '^error-codes/(?!(?:page|feed)(?:/|$))([^/]+)/(?!(?:page|feed|rss2?|atom)(?:/|$))([^/]+)/?$', 'index.php?error_code=$matches[2]', 'top' );
+	// Brand x appliance: /brands/{brand}/{appliance}/ — two segments only, so /brands/{brand}/ still
+	// resolves to the brand. The post slug is "{brand}-{appliance}", which keeps /brands/lg/washer-repair/
+	// and /brands/whirlpool/washer-repair/ from colliding, and makes a wrong pairing a clean 404.
+	add_rewrite_rule( '^brands/(?!(?:page|feed)(?:/|$))([^/]+)/(?!(?:page|feed|rss2?|atom)(?:/|$))([^/]+)/?$', 'index.php?brand_appliance=$matches[1]-$matches[2]', 'top' );
 }, 20 );
 
+/* Brand x appliance permalinks: /brands/{brand}/{appliance}/ from the post's own meta. */
+add_filter( 'post_type_link', function ( string $link, WP_Post $post ) {
+	if ( 'brand_appliance' !== $post->post_type ) {
+		return $link;
+	}
+	$brand   = get_post_meta( $post->ID, 'top_brand', true );
+	$service = get_post_meta( $post->ID, 'top_service', true );
+	return ( $brand && $service ) ? home_url( user_trailingslashit( 'brands/' . $brand . '/' . $service ) ) : $link;
+}, 10, 2 );
+
 /* Invalidate cached navigation data whenever content that feeds it changes. */
-foreach ( array( 'save_post_service', 'save_post_brand', 'save_post_service_area', 'save_post_post', 'deleted_post', 'edited_appliance' ) as $hook ) {
+foreach ( array( 'save_post_service', 'save_post_brand', 'save_post_brand_appliance', 'save_post_service_area', 'save_post_post', 'deleted_post', 'edited_appliance' ) as $hook ) {
 	add_action( $hook, fn() => delete_transient( 'top_nav_data' ) );
 }
 
@@ -197,7 +239,7 @@ function top_nav_data(): array {
 		return $data;
 	}
 	$data = array();
-	foreach ( array( 'service', 'brand', 'service_area' ) as $pt ) {
+	foreach ( array( 'service', 'brand', 'service_area', 'brand_appliance' ) as $pt ) {
 		$posts       = get_posts(
 			array(
 				'post_type'        => $pt,
@@ -222,6 +264,11 @@ function top_nav_data(): array {
 					$item['featured'] = (bool) get_post_meta( $p->ID, 'top_featured', true );
 					$item['logo']     = (int) get_post_meta( $p->ID, 'top_logo_id', true );
 					$item['premium']  = (bool) get_post_meta( $p->ID, 'top_premium', true );
+				} elseif ( 'brand_appliance' === $pt ) {
+					$item['brand']   = (string) get_post_meta( $p->ID, 'top_brand', true );
+					$item['service'] = (string) get_post_meta( $p->ID, 'top_service', true );
+					$item['short']   = get_post_meta( $p->ID, 'top_short_name', true ) ?: $item['title'];
+					$item['icon']    = get_post_meta( $p->ID, 'top_icon', true ) ?: 'tools';
 				} else {
 					$item['zips'] = array_filter( array_map( 'trim', explode( ',', (string) get_post_meta( $p->ID, 'top_zips', true ) ) ) );
 					$item['lat']  = (float) get_post_meta( $p->ID, 'top_lat', true );

@@ -30,6 +30,12 @@ Service pages: finished content lives in `seed/services/<slug>.html` (block mark
 article) and `seed/services/<slug>.json` (title, Rank Math title/description/keyword, H1, subtitle, FAQs,
 brands, costs). `bin/seed.php` uses them when present; other services keep provisional text.
 
+Brand × appliance pages (`/brands/{brand}/{appliance}/`) use the same two-file pattern in
+`seed/brand-appliances/<brand>-<appliance>.html` + `.json`, with `brand` and `service` naming the two slugs
+the permalink is built from. They are a `brand_appliance` CPT with no archive of its own — the brand page is
+the hub — and the brand page links down to whatever files exist, so the links always run both ways. A pairing
+with no file (for example `/brands/bosch/washer-repair/`) is a clean 404 rather than a thin page.
+
 ## Day to day
 
 | Task | Command |
@@ -93,8 +99,8 @@ the ZIP checker and the JSON-LD schema. In the block editor, core blocks read th
 ```
 docker-compose.yml   .env.example   package.json   scripts/ (esbuild, screenshots, lighthouse, json-ld check)
 bin/                 setup.sh, configure.php, seed.php, export.sh, import.sh, wp
-seed/                placeholder images used by seed.php
-docs/                brand.md, url-inventory.csv, seo-checklist.md (Lighthouse results + placeholders), screenshots/, research/
+seed/                photos, services/, brand-appliances/, posts/, *.json consumed by seed.php
+docs/                brand.md, url-inventory.csv, seo-checklist.md, seo/ (keywords + backlinks per month), cliente/, screenshots/, research/
 wp-content/themes/top-appliance/     theme.json, templates/, parts/, patterns/, src/ → assets/
 wp-content/plugins/top-appliance-core/  CPTs, settings, schema, blocks/
 ```

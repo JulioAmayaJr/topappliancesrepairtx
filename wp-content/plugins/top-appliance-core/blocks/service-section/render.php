@@ -1,7 +1,7 @@
 <?php
 /**
  * Service-specific sections for single-service pages. Each renders its own heading so the
- * template stays generic: brands | areas | faq | related | costs.
+ * template stays generic: brands | areas | faq | related | costs | brand-appliances.
  */
 defined( 'ABSPATH' ) || exit;
 $post_id = (int) ( $block->context['postId'] ?? get_the_ID() );
@@ -88,6 +88,52 @@ switch ( $section ) {
 			);
 		}
 		echo '</ul>';
+		$close();
+		break;
+
+	case 'brand-appliances':
+		// Brand x appliance pages: the rest of the family, plus the way back to the brand hub
+		// and to the appliance's own service page. Links run in both directions.
+		$brand_slug = (string) get_post_meta( $post_id, 'top_brand', true );
+		if ( ! $brand_slug ) {
+			return;
+		}
+		$brand_post = get_page_by_path( $brand_slug, OBJECT, 'brand' );
+		$brand_name = $brand_post ? top_plain_title( $brand_post ) : ucwords( str_replace( '-', ' ', $brand_slug ) );
+		$siblings   = array_values(
+			array_filter(
+				$data['brand_appliance'] ?? array(),
+				fn( $b ) => ( $b['brand'] ?? '' ) === $brand_slug && (int) $b['id'] !== $post_id
+			)
+		);
+		$svc_slug = (string) get_post_meta( $post_id, 'top_service', true );
+		$svc_post = $svc_slug ? get_page_by_path( $svc_slug, OBJECT, 'service' ) : null;
+		$open(
+			'ta-section--tint ta-svc-related',
+			'More ' . $brand_name,
+			sprintf( 'Other %s appliances we repair', $brand_name ),
+			sprintf( 'Same-day service, an upfront price and a warranty on parts and labor on every %s appliance we work on.', $brand_name )
+		);
+		if ( $siblings ) {
+			echo '<ul class="ta-services ta-services--compact">';
+			foreach ( $siblings as $b ) {
+				printf(
+					'<li class="ta-service"><a class="ta-service__link" href="%s"><span class="ta-service__icon">%s</span><span class="ta-service__text"><span class="ta-service__name">%s</span></span><span class="ta-service__led" aria-hidden="true"></span></a></li>',
+					esc_url( $b['url'] ),
+					top_icon( $b['icon'] ?? 'tools', '', 26 ), // phpcs:ignore
+					esc_html( $b['short'] ?? $b['title'] )
+				);
+			}
+			echo '</ul>';
+		}
+		echo '<p class="ta-more ta-more--center">';
+		if ( $brand_post ) {
+			printf( '<a href="%s">All %s appliance repair &rarr;</a>', esc_url( get_permalink( $brand_post ) ), esc_html( $brand_name ) );
+		}
+		if ( $svc_post ) {
+			printf( '%s<a href="%s">%s for every brand &rarr;</a>', $brand_post ? ' <span aria-hidden="true">&middot;</span> ' : '', esc_url( get_permalink( $svc_post ) ), esc_html( top_plain_title( $svc_post ) ) );
+		}
+		echo '</p>';
 		$close();
 		break;
 

@@ -234,6 +234,8 @@ update_option(
 			'pt_brand_title'            => '%title% Appliance Repair Houston %sep% %sitename%',
 			'pt_brand_archive_title'    => 'Brands We Service in Houston %sep% %sitename%',
 			'pt_brand_archive_description' => 'Appliance brands we repair in Houston, TX — from Sub-Zero, Thermador and Viking to Samsung, LG, Whirlpool and GE. Same-day service, 90-day warranty.',
+			// Brand x appliance pages set their own title; the fallback keeps the city in it.
+			'pt_brand_appliance_title'  => '%title% in Houston, TX %sep% %sitename%',
 			'pt_service_area_title'     => '%title% Appliance Repair %sep% %sitename%',
 			'pt_service_area_archive_title' => 'Service Areas Around Houston, TX %sep% %sitename%',
 			'pt_service_area_archive_description' => 'Cities where Top Appliances Repair offers same-day appliance repair: Houston, Katy, Sugar Land, Cypress, Spring, The Woodlands and more nearby areas.',
@@ -275,6 +277,7 @@ update_option(
 			'pt_page_sitemap'         => 'on',
 			'pt_service_sitemap'      => 'on',
 			'pt_brand_sitemap'        => 'on',
+			'pt_brand_appliance_sitemap' => 'on',
 			'pt_service_area_sitemap' => 'on',
 			'pt_error_code_sitemap'   => 'on',
 			'pt_attachment_sitemap'   => 'off',

@@ -140,6 +140,23 @@ body.admin-bar .ta-site-header {
 	width: 44px;
 	height: 44px;
 }
+/* The mark is its own <img>, separate from the wordmark, so the gear can turn
+   on its own. Only `transform` is animated, which the compositor handles with
+   no layout and no repaint; it adds no request, no JavaScript and ~90 bytes to
+   the already-inlined critical CSS. Anyone who asks for less motion gets none. */
+@media (prefers-reduced-motion: no-preference) {
+	.ta-brand__mark {
+		animation: ta-gear-spin 9s linear infinite;
+	}
+}
+@keyframes ta-gear-spin {
+	from {
+		transform: rotate(0deg);
+	}
+	to {
+		transform: rotate(360deg);
+	}
+}
 .ta-brand__name {
 	display: flex;
 	flex-direction: column;
